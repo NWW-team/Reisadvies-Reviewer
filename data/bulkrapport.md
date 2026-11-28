@@ -1,13 +1,13 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-11-27 over 226 reisadviezen.
+Gedraaid op 2026-11-28 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
 - **82** van de 226 adviezen hebben geen enkele harde fout.
 - **47** adviezen zitten boven de woordenlimiet.
 - Gemiddeld 1.0 eigen fouten per advies, los van wat uit de standaardtekst komt.
-- **103** van de 3238 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
+- **104** van de 3241 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
 
 ## Zit in de standaardtekst
 
@@ -27,25 +27,25 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
 | rood — fout | 276 | 144 |
-| geel/oranje — let op | 2265 | 224 |
+| geel/oranje — let op | 2268 | 224 |
 | grijs — ter overweging | 697 | 182 |
 
 ## Per regel
 
 | regel | adviezen | bevindingen |
 |---|---:|---:|
-| `zin-max-woorden` | 213 | 1217 |
+| `zin-max-woorden` | 213 | 1218 |
 | `zin-lijdende-vorm` | 158 | 404 |
-| `zin-frequentiewoord` | 146 | 416 |
+| `zin-frequentiewoord` | 146 | 415 |
 | `natuurgeweld-contact` | 124 | 124 |
-| `zin-twijfeltaal` | 99 | 164 |
+| `zin-twijfeltaal` | 100 | 165 |
 | `h4-niet-melden` | 64 | 65 |
 | `aanhalingstekens` | 52 | 83 |
 | `doc-woordenaantal` | 47 | 47 |
 | `kleur-variant` | 44 | 50 |
 | `link-tekstlengte` | 43 | 48 |
 | `h3-alleen-bij-uitzondering` | 41 | 41 |
-| `rubrieken-max` | 39 | 39 |
+| `rubrieken-max` | 40 | 40 |
 | `regionaal-gebiedenzin` | 32 | 32 |
 | `reisverzekering-vaste-tekst` | 31 | 31 |
 | `paspoort-geldigheid` | 28 | 28 |
@@ -87,6 +87,7 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `tekst-dubbel-woord` | 3 | 3 |
 | `postplaats-schrijfwijze` | 3 | 3 |
 | `reisverzekering-oranje-rood` | 3 | 3 |
+| `criminaliteit-themapagina` | 3 | 3 |
 | `h2-vast` | 2 | 2 |
 | `kleur-formulering-verboden` | 2 | 2 |
 | `kleur-vaste-tekst` | 2 | 2 |
@@ -95,7 +96,6 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `getallen-cijfers` | 2 | 2 |
 | `kleur-eerste-bullet-voluit` | 2 | 2 |
 | `telefoon-notatie` | 2 | 2 |
-| `criminaliteit-themapagina` | 2 | 2 |
 | `genderneutraal` | 2 | 3 |
 | `informatieservice-vaste-tekst` | 1 | 1 |
 | `vaccinaties-ggd` | 1 | 1 |

@@ -1,82 +1,18 @@
 {
-  "uitgevoerd": "2026-11-29T14:41:17.729Z",
+  "uitgevoerd": "2026-11-30T17:38:33.906Z",
   "gevraagd": 227,
-  "gelukt": 199,
+  "gelukt": 217,
   "mislukt": [
     {
       "iso": "VAT",
       "reden": "404 op zowel ISO-code als locationKey"
     },
     {
-      "iso": "STP",
+      "iso": "USA",
       "reden": "HTTP 429"
     },
     {
-      "iso": "SYC",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "SRB",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "SXM",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "SVN",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "SOM",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "SSD",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "SUR",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "SJM",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "TJK",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "TZA",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "THA",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "TGO",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "TKL",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "TUN",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "UKR",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "GBR",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "URY",
+      "iso": "TUV",
       "reden": "HTTP 429"
     },
     {
@@ -84,31 +20,23 @@
       "reden": "HTTP 429"
     },
     {
-      "iso": "VNM",
-      "reden": "HTTP 429"
-    },
-    {
       "iso": "VGB",
       "reden": "HTTP 429"
     },
     {
-      "iso": "VIR",
+      "iso": "VNM",
       "reden": "HTTP 429"
     },
     {
-      "iso": "WLF",
+      "iso": "ZMB",
       "reden": "HTTP 429"
     },
     {
-      "iso": "YEM",
+      "iso": "BQ-BO",
       "reden": "HTTP 429"
     },
     {
-      "iso": "ZWE",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "BQ-SA",
+      "iso": "BQ-SE",
       "reden": "HTTP 429"
     },
     {

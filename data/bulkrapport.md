@@ -1,13 +1,13 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-11-29 over 226 reisadviezen.
+Gedraaid op 2026-11-30 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
 - **82** van de 226 adviezen hebben geen enkele harde fout.
 - **47** adviezen zitten boven de woordenlimiet.
 - Gemiddeld 1.0 eigen fouten per advies, los van wat uit de standaardtekst komt.
-- **104** van de 3241 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
+- **107** van de 3238 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
 
 ## Zit in de standaardtekst
 
@@ -27,31 +27,31 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
 | rood — fout | 276 | 144 |
-| geel/oranje — let op | 2268 | 224 |
-| grijs — ter overweging | 697 | 182 |
+| geel/oranje — let op | 2262 | 224 |
+| grijs — ter overweging | 700 | 182 |
 
 ## Per regel
 
 | regel | adviezen | bevindingen |
 |---|---:|---:|
-| `zin-max-woorden` | 213 | 1218 |
+| `zin-max-woorden` | 213 | 1214 |
 | `zin-lijdende-vorm` | 158 | 404 |
 | `zin-frequentiewoord` | 146 | 415 |
 | `natuurgeweld-contact` | 124 | 124 |
-| `zin-twijfeltaal` | 100 | 165 |
+| `zin-twijfeltaal` | 100 | 167 |
 | `h4-niet-melden` | 64 | 65 |
 | `aanhalingstekens` | 52 | 83 |
 | `doc-woordenaantal` | 47 | 47 |
 | `kleur-variant` | 44 | 50 |
 | `link-tekstlengte` | 43 | 48 |
 | `h3-alleen-bij-uitzondering` | 41 | 41 |
-| `rubrieken-max` | 40 | 40 |
+| `rubrieken-max` | 39 | 39 |
 | `regionaal-gebiedenzin` | 32 | 32 |
 | `reisverzekering-vaste-tekst` | 31 | 31 |
 | `paspoort-geldigheid` | 28 | 28 |
 | `kinderen-paspoort` | 27 | 27 |
+| `woord-onbekend` | 27 | 50 |
 | `rubriek-vrij-te-hoog` | 26 | 26 |
-| `woord-onbekend` | 26 | 48 |
 | `h3-niet-melden` | 23 | 23 |
 | `rubrieken-volgorde` | 22 | 22 |
 | `nood-contactcenter` | 20 | 20 |
@@ -64,21 +64,21 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `h3-vaste-kop` | 10 | 10 |
 | `kort-actualiteit-verwijzing` | 9 | 9 |
 | `tekst-spatie-leesteken` | 9 | 10 |
-| `kort-een-actualiteit` | 8 | 9 |
 | `bagage-terug` | 7 | 7 |
 | `nood-lokale-hulpdiensten` | 7 | 7 |
 | `h4-natuurrisico` | 7 | 7 |
 | `nood-verwijzing-nood` | 7 | 7 |
 | `nood-verwijzing-crisis` | 7 | 7 |
 | `medicijnen-voldoende` | 7 | 7 |
+| `kort-een-actualiteit` | 7 | 8 |
 | `intro-vaste-tekst` | 6 | 6 |
 | `nederlands-verbuiging` | 6 | 6 |
 | `tekst-onzichtbaar-teken` | 6 | 6 |
+| `tekst-plakfout` | 6 | 6 |
 | `opmaak-vet-onderstreept` | 5 | 5 |
 | `eenheden-voluit` | 5 | 5 |
 | `titel-leestekens` | 5 | 5 |
-| `tekst-plakfout` | 5 | 5 |
-| `vragen-opeenvolgend` | 5 | 7 |
+| `vragen-opeenvolgend` | 5 | 6 |
 | `kinderen-documenten` | 5 | 5 |
 | `link-verboden-partij` | 5 | 6 |
 | `link-plakt-aan-woord` | 4 | 4 |
@@ -101,7 +101,6 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `vaccinaties-ggd` | 1 | 1 |
 | `vaccinaties-lcr` | 1 | 1 |
 | `tekst-cms-rest` | 1 | 1 |
-| `kort-max-bullets` | 1 | 1 |
 | `percentage-notatie` | 1 | 1 |
 | `valuta-notatie` | 1 | 1 |
 | `vaste-tekst-land-leeg` | 1 | 1 |
@@ -114,17 +113,17 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 
 | land | woorden | limiet |
 |---|---:|---:|
-| Thailand | 3225 | 2000 |
+| Thailand | 3269 | 2000 |
 | India | 3100 | 2000 |
 | Indonesië | 2789 | 2000 |
 | Ecuador | 2754 | 2000 |
-| Colombia | 2681 | 2000 |
 | Mexico | 2606 | 2000 |
 | Tanzania | 2518 | 2000 |
 | China | 2504 | 1500 |
 | Rusland | 2495 | 2000 |
 | Peru | 2461 | 2000 |
 | Filipijnen | 2436 | 2000 |
+| Colombia | 2423 | 2000 |
 | Turkije | 2416 | 2000 |
 | Venezuela | 2332 | 2000 |
 | Egypte | 2326 | 2000 |

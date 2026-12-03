@@ -1,13 +1,13 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-12-02 over 226 reisadviezen.
+Gedraaid op 2026-12-03 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
 - **82** van de 226 adviezen hebben geen enkele harde fout.
 - **47** adviezen zitten boven de woordenlimiet.
 - Gemiddeld 1.0 eigen fouten per advies, los van wat uit de standaardtekst komt.
-- **107** van de 3238 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
+- **109** van de 3240 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
 
 ## Zit in de standaardtekst
 
@@ -16,7 +16,7 @@ de standaardtekst lost ze allemaal tegelijk op.
 
 | regel | in hoeveel adviezen | wat |
 |---|---:|---|
-| `natuurgeweld-contact` | 110 | De zin over contact met de lokale autoriteiten wijkt af van het sjabloon. |
+| `natuurgeweld-contact` | 109 | De zin over contact met de lokale autoriteiten wijkt af van het sjabloon. |
 | `h4-niet-melden` | 49 | "Foto’s maken" gaat over foto's maken, en dat hoort niet in een reisadvies. |
 
 ## Per soort bevinding
@@ -26,18 +26,18 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
-| rood — fout | 276 | 144 |
-| geel/oranje — let op | 2262 | 224 |
-| grijs — ter overweging | 700 | 182 |
+| rood — fout | 275 | 144 |
+| geel/oranje — let op | 2261 | 225 |
+| grijs — ter overweging | 704 | 182 |
 
 ## Per regel
 
 | regel | adviezen | bevindingen |
 |---|---:|---:|
 | `zin-max-woorden` | 213 | 1214 |
-| `zin-lijdende-vorm` | 158 | 404 |
+| `zin-lijdende-vorm` | 159 | 405 |
 | `zin-frequentiewoord` | 146 | 415 |
-| `natuurgeweld-contact` | 124 | 124 |
+| `natuurgeweld-contact` | 123 | 123 |
 | `zin-twijfeltaal` | 100 | 167 |
 | `h4-niet-melden` | 64 | 65 |
 | `aanhalingstekens` | 52 | 83 |
@@ -50,7 +50,7 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `reisverzekering-vaste-tekst` | 31 | 31 |
 | `paspoort-geldigheid` | 28 | 28 |
 | `kinderen-paspoort` | 27 | 27 |
-| `woord-onbekend` | 27 | 50 |
+| `woord-onbekend` | 27 | 53 |
 | `rubriek-vrij-te-hoog` | 26 | 26 |
 | `h3-niet-melden` | 23 | 23 |
 | `rubrieken-volgorde` | 22 | 22 |
@@ -74,10 +74,10 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `intro-vaste-tekst` | 6 | 6 |
 | `nederlands-verbuiging` | 6 | 6 |
 | `tekst-onzichtbaar-teken` | 6 | 6 |
-| `tekst-plakfout` | 6 | 6 |
 | `opmaak-vet-onderstreept` | 5 | 5 |
 | `eenheden-voluit` | 5 | 5 |
 | `titel-leestekens` | 5 | 5 |
+| `tekst-plakfout` | 5 | 5 |
 | `vragen-opeenvolgend` | 5 | 6 |
 | `kinderen-documenten` | 5 | 5 |
 | `link-verboden-partij` | 5 | 6 |

@@ -1,13 +1,13 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-12-04 over 226 reisadviezen.
+Gedraaid op 2026-12-05 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
 - **84** van de 226 adviezen hebben geen enkele harde fout.
 - **46** adviezen zitten boven de woordenlimiet.
 - Gemiddeld 1.0 eigen fouten per advies, los van wat uit de standaardtekst komt.
-- **109** van de 3232 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
+- **109** van de 3229 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
 
 ## Zit in de standaardtekst
 
@@ -27,16 +27,16 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
 | rood — fout | 272 | 142 |
-| geel/oranje — let op | 2259 | 225 |
-| grijs — ter overweging | 701 | 182 |
+| geel/oranje — let op | 2257 | 225 |
+| grijs — ter overweging | 700 | 182 |
 
 ## Per regel
 
 | regel | adviezen | bevindingen |
 |---|---:|---:|
-| `zin-max-woorden` | 213 | 1213 |
+| `zin-max-woorden` | 213 | 1211 |
 | `zin-lijdende-vorm` | 159 | 403 |
-| `zin-frequentiewoord` | 146 | 414 |
+| `zin-frequentiewoord` | 145 | 413 |
 | `natuurgeweld-contact` | 121 | 121 |
 | `zin-twijfeltaal` | 100 | 165 |
 | `h4-niet-melden` | 64 | 65 |

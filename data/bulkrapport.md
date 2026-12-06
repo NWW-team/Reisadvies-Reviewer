@@ -1,6 +1,6 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-12-05 over 226 reisadviezen.
+Gedraaid op 2026-12-06 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
@@ -16,7 +16,7 @@ de standaardtekst lost ze allemaal tegelijk op.
 
 | regel | in hoeveel adviezen | wat |
 |---|---:|---|
-| `natuurgeweld-contact` | 106 | De zin over contact met de lokale autoriteiten wijkt af van het sjabloon. |
+| `natuurgeweld-contact` | 105 | De zin over contact met de lokale autoriteiten wijkt af van het sjabloon. |
 | `h4-niet-melden` | 49 | "Foto’s maken" gaat over foto's maken, en dat hoort niet in een reisadvies. |
 
 ## Per soort bevinding
@@ -27,17 +27,17 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
 | rood — fout | 272 | 142 |
-| geel/oranje — let op | 2257 | 225 |
-| grijs — ter overweging | 700 | 182 |
+| geel/oranje — let op | 2258 | 225 |
+| grijs — ter overweging | 699 | 182 |
 
 ## Per regel
 
 | regel | adviezen | bevindingen |
 |---|---:|---:|
-| `zin-max-woorden` | 213 | 1211 |
+| `zin-max-woorden` | 213 | 1212 |
 | `zin-lijdende-vorm` | 159 | 403 |
-| `zin-frequentiewoord` | 145 | 413 |
-| `natuurgeweld-contact` | 121 | 121 |
+| `zin-frequentiewoord` | 145 | 412 |
+| `natuurgeweld-contact` | 120 | 120 |
 | `zin-twijfeltaal` | 100 | 165 |
 | `h4-niet-melden` | 64 | 65 |
 | `aanhalingstekens` | 52 | 83 |
@@ -71,10 +71,10 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `nood-verwijzing-nood` | 7 | 7 |
 | `nood-verwijzing-crisis` | 7 | 7 |
 | `medicijnen-voldoende` | 7 | 7 |
+| `opmaak-vet-onderstreept` | 6 | 6 |
 | `intro-vaste-tekst` | 6 | 6 |
 | `nederlands-verbuiging` | 6 | 6 |
 | `tekst-onzichtbaar-teken` | 6 | 6 |
-| `opmaak-vet-onderstreept` | 5 | 5 |
 | `eenheden-voluit` | 5 | 5 |
 | `titel-leestekens` | 5 | 5 |
 | `tekst-plakfout` | 5 | 5 |

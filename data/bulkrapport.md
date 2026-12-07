@@ -1,6 +1,6 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-12-06 over 226 reisadviezen.
+Gedraaid op 2026-12-07 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
@@ -126,7 +126,7 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | Turkije | 2416 | 2000 |
 | Venezuela | 2332 | 2000 |
 | Egypte | 2326 | 2000 |
-| China | 2315 | 1500 |
+| China | 2314 | 1500 |
 | Irak | 2283 | 2000 |
 
 ---

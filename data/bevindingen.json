@@ -119,7 +119,7 @@
         "fragment": "Kijk op de website van de Arubaanse overheid voor welke landen dit geldt."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 07-12-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 07-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "AFG.xml",
@@ -336,7 +336,7 @@
         "fragment": "Vrouwen moeten altijd vergezeld worden door een ‘mahram’ (een mannelijk familielid)."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 23-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 23-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "AGO.xml",
@@ -501,7 +501,7 @@
         "kop": "Geldzaken"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 18-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 18-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "AIA.xml",
@@ -554,7 +554,7 @@
         "fragment": "Orkanen"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 04-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 04-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "ALB.xml",
@@ -696,30 +696,32 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 30-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 30-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "AND.xml",
     "iso": "AND",
     "land": "Andorra",
-    "woorden": 844,
+    "woorden": 842,
     "woordenlimiet": 1500,
     "kleurcodes": [
       "groen"
     ],
     "zinnen": 40,
-    "fout": 0,
-    "letop": 4,
+    "fout": 1,
+    "letop": 5,
     "info": 0,
     "perErnst": {
-      "fout": 0,
-      "let-op": 4,
+      "fout": 1,
+      "let-op": 5,
       "info": 0
     },
     "perRegel": {
       "reisverzekering-vaste-tekst": 1,
+      "woord-onbekend": 1,
       "zin-max-woorden": 2,
-      "zin-lijdende-vorm": 1
+      "zin-lijdende-vorm": 1,
+      "link-plakt-aan-woord": 1
     },
     "teBespreken": {
       "twijfelUitSjabloon": []
@@ -732,6 +734,16 @@
         "boodschap": "De openingstekst over de reisverzekering wijkt af van de vaste tekst in het nieuwe format.",
         "fragment": "Sluit altijd een goede reisverzekering af die de extra kosten dekt van bijvoorbeeld ziekenhuisopname, of als u naar Nederland moet worden vervoerd (repatriëring). Uw basiszorgverzekering vergoedt deze kosten niet altijd 100 procent.",
         "verwacht": "Sluit altijd een goede reisverzekering af die extra kosten dekt. Bijvoorbeeld van ziekenhuisopname, of als u naar Nederland moet worden vervoerd (repatriëring). Uw basiszorgverzekering vergoedt deze kosten niet altijd 100 procent."
+      },
+      {
+        "regel": "woord-onbekend",
+        "ernst": "let-op",
+        "bron": "Tekstcontrole (SpellingSpeurneus)",
+        "boodschap": "\"paginaWat\" staat niet in de woordenlijst.",
+        "fragment": "Bekijk wat u vanuit Andorra mee terug mag nemen naar Nederland op de paginaWat mag ik meenemen naar Nederland?",
+        "kop": "Bagageregels",
+        "herkomst": "aanvulling",
+        "notitie": "Klopt het woord wel? Klik dan op \"Woord is juist\"; het komt op de lijst met voorstellen voor regels/uitzonderingen.txt."
       },
       {
         "regel": "zin-max-woorden",
@@ -756,9 +768,18 @@
         "boodschap": "Lijdende vorm: \"worden … vervoerd\". Schrijf actief.",
         "fragment": "Sluit altijd een goede reisverzekering af die de extra kosten dekt van bijvoorbeeld ziekenhuisopname, of als u naar Nederland moet worden vervoerd (repatriëring).",
         "kop": "Reisverzekering"
+      },
+      {
+        "regel": "link-plakt-aan-woord",
+        "ernst": "fout",
+        "bron": "Tekstcontrole (SpellingSpeurneus)",
+        "boodschap": "De link plakt aan het woord ervoor: \"Wat mag ik meenemen naar Nederland?…\".",
+        "fragment": "Wat mag ik meenemen naar Nederland?",
+        "herkomst": "aanvulling",
+        "notitie": "Er staat geen spatie tussen het woord en de link. Soms valt daardoor de eerste letter van een woord buiten de link (\"K\" en dan \"ijk op de website\"), soms plakken twee woorden aan elkaar."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 07-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 07-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "ARE.xml",
@@ -1045,7 +1066,7 @@
         "fragment": "De geboortedatum is niet volledig als er ‘00’ of ‘XX’ staat bij uw geboortedag, -maand of -jaar."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 19-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 19-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "ARG.xml",
@@ -1159,7 +1180,7 @@
         "kop": "In geval van nood"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 25-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 25-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "ARM.xml",
@@ -1266,7 +1287,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 31-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 31-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "ASM.xml",
@@ -1385,7 +1406,7 @@
         "fragment": "Neem contact op met de Department of Legal Affairs van Amerikaans-Samoa"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 22-04-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 22-04-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "ATA.xml",
@@ -1632,7 +1653,7 @@
         "fragment": "Richtlijnen van de International Association of Antarctica Tour Operators (IAATO)"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 25-08-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 25-08-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "ATG.xml",
@@ -1688,7 +1709,7 @@
         "kop": "Natuurgeweld"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 18-03-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 18-03-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "AUS.xml",
@@ -1842,7 +1863,7 @@
         "kop": "In geval van nood"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "AUT.xml",
@@ -1920,7 +1941,7 @@
         "fragment": "Sinds oktober 2023 is het dreigingsniveau in Oostenrijk aangepast naar het niveau ‘hoog’, als gevolg van de situatie in het Midden-Oosten."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 29-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 29-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "AZE.xml",
@@ -2032,7 +2053,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 03-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 03-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BDI.xml",
@@ -2268,7 +2289,7 @@
         "notitie": "Er staat geen spatie tussen het woord en de link. Soms valt daardoor de eerste letter van een woord buiten de link (\"K\" en dan \"ijk op de website\"), soms plakken twee woorden aan elkaar."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 21-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 21-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BEL.xml",
@@ -2350,7 +2371,7 @@
         "kop": "In geval van nood"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 27-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 27-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BEN.xml",
@@ -2512,7 +2533,7 @@
         "fragment": "De grensstrook (50 km) tussen Benin en Nigeria, in de departementen Alibori en Borgou."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 15-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 15-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BFA.xml",
@@ -2679,7 +2700,7 @@
         "kop": "In het kort"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 18-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 18-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BGD.xml",
@@ -2894,7 +2915,7 @@
         "fragment": "Neem hiervoor contact op met het ministerie van Buitenlandse Zaken van Bangladesh"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 20-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 20-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BGR.xml",
@@ -2950,7 +2971,7 @@
         "kop": "Paspoort, ID-kaart, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 19-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 19-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BHR.xml",
@@ -3055,7 +3076,7 @@
         "kop": "Actueel"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 21-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 21-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BHS.xml",
@@ -3137,7 +3158,7 @@
         "fragment": "contact op met het Nederlandse consulaat-generaal in Miami, Verenigde Staten"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 01-12-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 01-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BIH.xml",
@@ -3200,7 +3221,7 @@
         "kop": "Natuurgeweld"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 15-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 15-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BLR.xml",
@@ -3344,7 +3365,7 @@
         "fragment": "Heeft u naast de Nederlandse ook de Belarussische nationaliteit?"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 17-08-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 17-08-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BLZ.xml",
@@ -3408,7 +3429,7 @@
         "kop": "Criminaliteit"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 08-12-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 08-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BOL.xml",
@@ -3764,7 +3785,7 @@
         "fragment": "U kunt ook de app ‘An sivetur’ downloaden."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 10-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 10-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BQ-BO.xml",
@@ -3902,7 +3923,7 @@
         "fragment": "Lees wat u kunt doen op de crisiswebsite van het Openbaar Lichaam Bonaire"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 01-12-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 01-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BQ-SA.xml",
@@ -4000,7 +4021,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 11-05-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 11-05-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BQ-SE.xml",
@@ -4140,7 +4161,7 @@
         "fragment": "Lees wat u kunt doen op de website van het Openbaar Lichaam Sint Eustatius"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 11-05-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 11-05-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BRA.xml",
@@ -4377,7 +4398,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 30-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 30-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BRB.xml",
@@ -4431,7 +4452,7 @@
         "kop": "Natuurgeweld"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 08-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 08-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BRN.xml",
@@ -4532,7 +4553,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 09-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 09-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BTN.xml",
@@ -4654,7 +4675,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 02-12-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 02-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "BWA.xml",
@@ -4726,7 +4747,7 @@
         "kop": "Natuurgeweld"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 01-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 01-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "CAF.xml",
@@ -4865,7 +4886,7 @@
         "fragment": "Neem contact op met de ambassade van de Centraal-Afrikaanse Republiek in Brussel"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 22-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 22-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "CAN.xml",
@@ -4986,7 +5007,7 @@
         "fragment": "Bekijk of u een verklaring nodig heeft voor uw medicijnen op de website van de Canadese overheid"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 19-08-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 19-08-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "CHE.xml",
@@ -5279,7 +5300,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 21-08-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 21-08-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "CHN.xml",
@@ -5717,30 +5738,29 @@
         "fragment": "Wees alert op Chinese jongeren die goed Engels spreken en zich als ‘gids’ aanbieden."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 03-12-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 03-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "CIV.xml",
     "iso": "CIV",
     "land": "Ivoorkust",
-    "woorden": 1369,
+    "woorden": 1357,
     "woordenlimiet": 2000,
     "kleurcodes": [
       "rood",
       "oranje",
       "geel"
     ],
-    "zinnen": 74,
-    "fout": 2,
+    "zinnen": 72,
+    "fout": 1,
     "letop": 5,
     "info": 1,
     "perErnst": {
-      "fout": 2,
+      "fout": 1,
       "let-op": 5,
       "info": 1
     },
     "perRegel": {
-      "kleur-variant": 1,
       "kleur-vervolg-bullet-kort": 1,
       "h4-niet-melden": 1,
       "zin-max-woorden": 3,
@@ -5753,15 +5773,6 @@
       ]
     },
     "bevindingen": [
-      {
-        "regel": "kleur-variant",
-        "ernst": "fout",
-        "bron": "MX, tab Kleurcode-teksten",
-        "boodschap": "Dit advies heeft meerdere kleurcodes, dus bij geel hoort de verkorte variant. Nu staat de volledige uitleg er. Er staat \"erheen\", er hoort \"hierheen\" te staan.",
-        "fragment": "U kunt erheen reizen.",
-        "verwacht": "U kunt hierheen reizen.",
-        "notitie": "Bij meerdere kleurcodes staat per gebied de verkorte uitleg; de volledige uitleg volgt onder Regionale risico's."
-      },
       {
         "regel": "kleur-vervolg-bullet-kort",
         "ernst": "let-op",
@@ -5791,8 +5802,8 @@
         "ernst": "info",
         "bron": "SW, Begrijpelijkheid > B1",
         "boodschap": "\"soms\" zegt hoe vaak iets gebeurt. Klopt dat hier, of kan het stelliger?",
-        "fragment": "Op wegen buiten de stad zijn soms bendes actief die automobilisten proberen af te persen.",
-        "kop": "Criminaliteit"
+        "fragment": "In Ivoorkust kunnen soms demonstraties voorkomen.",
+        "kop": "Demonstraties"
       },
       {
         "regel": "zin-lijdende-vorm",
@@ -5819,7 +5830,7 @@
         "kop": "Reisvaccinaties"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 11-06-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 10-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "CMR.xml",
@@ -6028,7 +6039,7 @@
         "fragment": "Het grensgebied tussen Kameroen en Nigeria (40 km vanaf de grens)."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 27-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 27-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "COD.xml",
@@ -6413,7 +6424,7 @@
         "fragment": "Lees meer over rijden in de DRC op de website van de ANWB onder ‘Congo-Kinshasa’."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 03-12-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 03-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "COG.xml",
@@ -6545,7 +6556,7 @@
         "kop": "Reisvaccinaties"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 04-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 04-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "COK.xml",
@@ -6581,13 +6592,13 @@
         "verwacht": "Neem contact op met de lokale autoriteiten, uw accommodatie of reisorganisatie als u een vraag heeft over de actuele situatie."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 24-04-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 24-04-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "COL.xml",
     "iso": "COL",
     "land": "Colombia",
-    "woorden": 2423,
+    "woorden": 2391,
     "woordenlimiet": 2000,
     "kleurcodes": [
       "rood",
@@ -6595,27 +6606,25 @@
       "geel"
     ],
     "zinnen": 128,
-    "fout": 4,
-    "letop": 23,
-    "info": 11,
+    "fout": 3,
+    "letop": 21,
+    "info": 12,
     "perErnst": {
-      "fout": 4,
-      "let-op": 23,
-      "info": 11
+      "fout": 3,
+      "let-op": 21,
+      "info": 12
     },
     "perRegel": {
       "doc-woordenaantal": 1,
       "kleur-variant": 1,
-      "kleur-vervolg-bullet-kort": 1,
       "natuurgeweld-contact": 1,
       "paspoort-geldigheid": 1,
       "rubriek-vrij-te-hoog": 1,
-      "tekst-dubbel-woord": 1,
       "postplaats-schrijfwijze": 1,
       "zin-frequentiewoord": 8,
-      "zin-max-woorden": 13,
-      "zin-lijdende-vorm": 6,
-      "zin-twijfeltaal": 3
+      "zin-max-woorden": 11,
+      "zin-lijdende-vorm": 7,
+      "zin-twijfeltaal": 4
     },
     "teBespreken": {
       "twijfelUitSjabloon": []
@@ -6625,11 +6634,11 @@
         "regel": "doc-woordenaantal",
         "ernst": "fout",
         "bron": "MX, tab Richtlijn woordenaantal",
-        "boodschap": "Het advies telt 2423 woorden. De richtlijn is minder dan 2000 bij meerdere kleurcodes.",
+        "boodschap": "Het advies telt 2391 woorden. De richtlijn is minder dan 2000 bij meerdere kleurcodes.",
         "detail": [
-          "Regionale risico's (514 woorden)",
-          "Criminaliteit (339 woorden)",
-          "Natuurgeweld (254 woorden)"
+          "Regionale risico's (499 woorden)",
+          "Criminaliteit (326 woorden)",
+          "Natuurgeweld (245 woorden)"
         ],
         "notitie": "De tool wijst de langste blokken aan maar schrapt niet zelf: wat weg kan is een inhoudelijke keuze. Bij Regionale risico's staat naast de vaste kleurtekst ook vrije tekst: welke gebieden onder een kleur vallen, en waarom. Daar zit vaak ruimte."
       },
@@ -6638,17 +6647,9 @@
         "ernst": "fout",
         "bron": "MX, tab Kleurcode-teksten",
         "boodschap": "Bij kleurcode oranje ontbreekt een vaste zin: \"Het is niet veilig er op vakantie te gaan.\"",
-        "fragment": "Kleurcode oranje geldt voor verschillende gebieden die grenzen aan de regio’s met kleurcode rood en gebieden in het zuidoosten van Colombia. Reis alleen hierheen als het noodzakelijk is.",
+        "fragment": "Kleurcode oranje geldt voor verschillende gebieden die grenzen aan de regio’s met kleurcode rood en gebieden in het oosten en zuidoosten van Colombia. Reis alleen hierheen als het noodzakelijk is.",
         "verwacht": "Het is niet veilig er op vakantie te gaan.",
         "notitie": "Bij meerdere kleurcodes staat per gebied de verkorte uitleg; de volledige uitleg volgt onder Regionale risico's."
-      },
-      {
-        "regel": "kleur-vervolg-bullet-kort",
-        "ernst": "let-op",
-        "bron": "MX, tab Kleurcode-teksten, kolom NB",
-        "boodschap": "Deze vervolgbullet begint met \"Kleurcode\". Bij één of twee gebieden is de vaste vorm \"Voor … geldt kleurcode …\": dan leest \"In het kort\" als één verhaal. Alleen bij een opsomming van meer dan twee gebieden mag de kleur vooraan.",
-        "fragment": "Kleurcode oranje geldt voor verschillende gebieden die grenzen aan de regio’s met kleurcode rood en gebieden in het zuidoosten van Colombia. Reis alleen hierheen als het noodzakelijk is.",
-        "verwacht": "Voor … geldt kleurcode …"
       },
       {
         "regel": "natuurgeweld-contact",
@@ -6673,17 +6674,6 @@
         "boodschap": "\"Landmijnen\" staat boven \"Wetten en gebruiken\".",
         "fragment": "Landmijnen",
         "notitie": "Deze rubriek hoort onder \"Wetten en gebruiken\" te staan, en onder alles wat daarboven komt: Terrorisme > Oorlog en conflict > Criminaliteit > Wetten en gebruiken. Boven Natuurgeweld mag hij wel, en onderling ligt de volgorde van de vrije rubrieken niet vast."
-      },
-      {
-        "regel": "tekst-dubbel-woord",
-        "ernst": "fout",
-        "bron": "Tekstcontrole (SpellingSpeurneus)",
-        "boodschap": "\"Het\" staat er twee keer achter elkaar.",
-        "fragment": "Het het departement Guainía. Behalve de stad Inírida (kleurcode geel).",
-        "kop": "Regionale risico's",
-        "verwacht": "Het",
-        "herkomst": "aanvulling",
-        "notitie": "Meestal blijft bij het herschrijven van een zin het oude woord staan."
       },
       {
         "regel": "postplaats-schrijfwijze",
@@ -6717,7 +6707,7 @@
         "ernst": "info",
         "bron": "SW, Begrijpelijkheid > B1",
         "boodschap": "\"soms\" zegt hoe vaak iets gebeurt. Klopt dat hier, of kan het stelliger?",
-        "fragment": "Ze plegen soms aanslagen of versperren wegen.",
+        "fragment": "Ze plegen soms aanslagen of ze sluiten wegen af.",
         "kop": "Criminaliteit"
       },
       {
@@ -6725,15 +6715,15 @@
         "ernst": "info",
         "bron": "SW, Begrijpelijkheid > B1",
         "boodschap": "\"vaak\" zegt hoe vaak iets gebeurt. Klopt dat hier, of kan het stelliger?",
-        "fragment": "Berovingen worden vaak gepleegd door passerende motorrijders.",
+        "fragment": "Vaak worden mensen beroofd door criminelen die langsrijden op een motor.",
         "kop": "Criminaliteit"
       },
       {
         "regel": "zin-lijdende-vorm",
         "ernst": "let-op",
         "bron": "SW, Begrijpelijkheid > B1",
-        "boodschap": "Lijdende vorm: \"worden … gepleegd\". Schrijf actief.",
-        "fragment": "Berovingen worden vaak gepleegd door passerende motorrijders.",
+        "boodschap": "Lijdende vorm: \"worden … beroofd\". Schrijf actief.",
+        "fragment": "Vaak worden mensen beroofd door criminelen die langsrijden op een motor.",
         "kop": "Criminaliteit"
       },
       {
@@ -6742,14 +6732,6 @@
         "bron": "SW, Begrijpelijkheid > B1",
         "boodschap": "\"vaak\" zegt hoe vaak iets gebeurt. Klopt dat hier, of kan het stelliger?",
         "fragment": "Hier zitten vaak bendes achter.",
-        "kop": "Criminaliteit"
-      },
-      {
-        "regel": "zin-max-woorden",
-        "ernst": "let-op",
-        "bron": "SW, Begrijpelijkheid > B1",
-        "boodschap": "Deze zin telt 25 woorden. Maximaal 15.",
-        "fragment": "Vooral in de hoofdstad Bogotá en steden zoals Medellín, Barranquilla, Santa Marta, Cali en Cartagena is de criminaliteit verder toegenomen en vinden veel berovingen plaats.",
         "kop": "Criminaliteit"
       },
       {
@@ -6809,19 +6791,19 @@
         "kop": "Wetten en gebruiken"
       },
       {
-        "regel": "zin-lijdende-vorm",
-        "ernst": "let-op",
-        "bron": "SW, Begrijpelijkheid > B1",
-        "boodschap": "Lijdende vorm: \"worden … geannuleerd\". Schrijf actief.",
-        "fragment": "Vliegvelden kunnen dan tijdelijk sluiten en vluchten kunnen worden geannuleerd.",
-        "kop": "Natuurgeweld"
-      },
-      {
         "regel": "zin-twijfeltaal",
         "ernst": "info",
         "bron": "SW, Begrijpelijkheid > B1",
         "boodschap": "Twijfeltaal: \"mogelijk\".",
         "fragment": "Mogelijk moet u het gebied verlaten, of een andere reisroute nemen.",
+        "kop": "Natuurgeweld"
+      },
+      {
+        "regel": "zin-lijdende-vorm",
+        "ernst": "let-op",
+        "bron": "SW, Begrijpelijkheid > B1",
+        "boodschap": "Lijdende vorm: \"worden … geannuleerd\". Schrijf actief.",
+        "fragment": "Vliegvelden kunnen tijdelijk sluiten en vluchten kunnen worden geannuleerd.",
         "kop": "Natuurgeweld"
       },
       {
@@ -6852,8 +6834,8 @@
         "regel": "zin-max-woorden",
         "ernst": "let-op",
         "bron": "SW, Begrijpelijkheid > B1",
-        "boodschap": "Deze zin telt 21 woorden. Maximaal 15.",
-        "fragment": "Kleurcode oranje geldt voor verschillende gebieden die grenzen aan de regio’s met kleurcode rood en gebieden in het zuidoosten van Colombia.",
+        "boodschap": "Deze zin telt 23 woorden. Maximaal 15.",
+        "fragment": "Kleurcode oranje geldt voor verschillende gebieden die grenzen aan de regio’s met kleurcode rood en gebieden in het oosten en zuidoosten van Colombia.",
         "kop": "In het kort"
       },
       {
@@ -6865,11 +6847,19 @@
         "kop": "Regionale risico's"
       },
       {
-        "regel": "zin-max-woorden",
+        "regel": "zin-twijfeltaal",
+        "ernst": "info",
+        "bron": "SW, Begrijpelijkheid > B1",
+        "boodschap": "Twijfeltaal: \"mogelijk\".",
+        "fragment": "Het noorden van Guaviare (kaart wordt zo snel mogelijk aangepast).",
+        "kop": "Regionale risico's"
+      },
+      {
+        "regel": "zin-lijdende-vorm",
         "ernst": "let-op",
         "bron": "SW, Begrijpelijkheid > B1",
-        "boodschap": "Deze zin telt 16 woorden. Maximaal 15.",
-        "fragment": "Behalve Caño Cristales en de stad San Jose de Guaviare en hun directe omgeving (kleurcode geel).",
+        "boodschap": "Lijdende vorm: \"wordt … aangepast\". Schrijf actief.",
+        "fragment": "Het noorden van Guaviare (kaart wordt zo snel mogelijk aangepast).",
         "kop": "Regionale risico's"
       },
       {
@@ -6937,7 +6927,7 @@
         "kop": "Reisvaccinaties"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 30-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 10-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "COM.xml",
@@ -7008,7 +6998,7 @@
         "fragment": "Neem contact op met de ambassade van de Comoren in Brussel voor meer informatie over visa"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 12-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 12-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "CPV.xml",
@@ -7098,7 +7088,7 @@
         "kop": "Reisvaccinaties"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 30-06-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 30-06-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "CRI.xml",
@@ -7358,7 +7348,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 06-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 06-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "CUB.xml",
@@ -7600,7 +7590,7 @@
         "fragment": "Maximaal 48 uur voor vertrek naar Cuba moet u het online immigratieformulier ‘D’Viajeros’ invullen (informatie in het Spaans)."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 23-06-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 23-06-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "CUW.xml",
@@ -7746,7 +7736,7 @@
         "fragment": "Slachtoffers worden ook wel ‘trago-meisjes’ genoemd."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 17-06-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 17-06-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "CYM.xml",
@@ -7818,7 +7808,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 05-01-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 05-01-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "CYP.xml",
@@ -7954,7 +7944,7 @@
         "fragment": "Dit deel noemt zich de ‘Turkse Republiek van Noord-Cyprus’ en wordt alleen door Turkije erkend."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 03-12-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 03-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "CZE.xml",
@@ -8041,7 +8031,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 23-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 23-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "DEU.xml",
@@ -8127,13 +8117,13 @@
         "kop": "Paspoort, ID-kaart, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 27-08-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 27-08-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "DJI.xml",
     "iso": "DJI",
     "land": "Djibouti",
-    "woorden": 1372,
+    "woorden": 1356,
     "woordenlimiet": 2000,
     "kleurcodes": [
       "rood",
@@ -8141,12 +8131,12 @@
     ],
     "zinnen": 70,
     "fout": 3,
-    "letop": 7,
-    "info": 3,
+    "letop": 6,
+    "info": 2,
     "perErnst": {
       "fout": 3,
-      "let-op": 7,
-      "info": 3
+      "let-op": 6,
+      "info": 2
     },
     "perRegel": {
       "kleur-variant": 1,
@@ -8154,9 +8144,8 @@
       "reisverzekering-oranje-rood": 1,
       "natuurgeweld-contact": 1,
       "rubrieken-max": 1,
-      "zin-frequentiewoord": 1,
       "zin-lijdende-vorm": 1,
-      "zin-max-woorden": 4,
+      "zin-max-woorden": 3,
       "schuine-streep": 1,
       "eenheden-voluit": 1
     },
@@ -8207,28 +8196,12 @@
         "plek": "Welke veiligheidsrisico's zijn er in Djibouti?"
       },
       {
-        "regel": "zin-frequentiewoord",
-        "ernst": "info",
-        "bron": "SW, Begrijpelijkheid > B1",
-        "boodschap": "\"soms\" zegt hoe vaak iets gebeurt. Klopt dat hier, of kan het stelliger?",
-        "fragment": "In Djibouti zijn soms terroristische aanslagen.",
-        "kop": "Terrorisme"
-      },
-      {
         "regel": "zin-lijdende-vorm",
         "ernst": "let-op",
         "bron": "SW, Begrijpelijkheid > B1",
         "boodschap": "Lijdende vorm: \"wordt … beroofd\". Schrijf actief.",
         "fragment": "Door een goede voorbereiding verkleint u het risico dat u wordt beroofd of opgelicht.",
         "kop": "Criminaliteit"
-      },
-      {
-        "regel": "zin-max-woorden",
-        "ernst": "let-op",
-        "bron": "SW, Begrijpelijkheid > B1",
-        "boodschap": "Deze zin met link telt 21 woorden. Maximaal 20.",
-        "fragment": "Lees meer over het meenemen van kunst en antiek uit het buitenland op de website van de Inspectie Overheidsinformatie en Erfgoed.",
-        "kop": "Bagageregels"
       },
       {
         "regel": "zin-max-woorden",
@@ -8269,7 +8242,7 @@
         "fragment": "het grensgebied tussen Djibouti en Eritrea (10 km tot de grens)"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 16-06-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 10-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "DMA.xml",
@@ -8340,7 +8313,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 11-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 11-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "DNK.xml",
@@ -8365,7 +8338,7 @@
       "twijfelUitSjabloon": []
     },
     "bevindingen": [],
-    "gewijzigd": "Laatst gewijzigd op: 27-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 27-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "DOM.xml",
@@ -8486,7 +8459,7 @@
         "fragment": "Neem contact op met de ambassade van de Dominicaanse Republiek in Den Haag"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 10-06-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 10-06-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "DZA.xml",
@@ -8828,38 +8801,40 @@
         "fragment": "Zoals een bonnetje van de winkel of een ‘certificaat van authenticiteit’, waarop staat dat uw souvenir een kopie is en geen origineel antiek voorwerp."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 30-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 30-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "ECU.xml",
     "iso": "ECU",
     "land": "Ecuador",
-    "woorden": 2754,
+    "woorden": 2840,
     "woordenlimiet": 2000,
     "kleurcodes": [
       "rood",
       "oranje",
       "geel"
     ],
-    "zinnen": 148,
-    "fout": 5,
-    "letop": 23,
-    "info": 16,
+    "zinnen": 152,
+    "fout": 6,
+    "letop": 27,
+    "info": 13,
     "perErnst": {
-      "fout": 5,
-      "let-op": 23,
-      "info": 16
+      "fout": 6,
+      "let-op": 27,
+      "info": 13
     },
     "perRegel": {
       "doc-woordenaantal": 1,
       "kleur-variant": 2,
+      "kort-een-actualiteit": 1,
+      "kort-max-bullets": 1,
       "kleur-vervolg-bullet-kort": 1,
       "nood-contactcenter": 1,
       "natuurgeweld-contact": 1,
       "tekst-dubbel-woord": 1,
-      "woord-onbekend": 5,
+      "woord-onbekend": 4,
+      "zin-lijdende-vorm": 6,
       "zin-max-woorden": 16,
-      "zin-lijdende-vorm": 5,
       "zin-frequentiewoord": 8,
       "aanhalingstekens": 3
     },
@@ -8873,10 +8848,10 @@
         "regel": "doc-woordenaantal",
         "ernst": "fout",
         "bron": "MX, tab Richtlijn woordenaantal",
-        "boodschap": "Het advies telt 2754 woorden. De richtlijn is minder dan 2000 bij meerdere kleurcodes.",
+        "boodschap": "Het advies telt 2840 woorden. De richtlijn is minder dan 2000 bij meerdere kleurcodes.",
         "detail": [
           "Paspoort, visum, rijbewijs (557 woorden)",
-          "Criminaliteit (424 woorden)",
+          "Criminaliteit (429 woorden)",
           "Regionale risico's (355 woorden)"
         ],
         "notitie": "De tool wijst de langste blokken aan maar schrapt niet zelf: wat weg kan is een inhoudelijke keuze. Bij Regionale risico's staat naast de vaste kleurtekst ook vrije tekst: welke gebieden onder een kleur vallen, en waarom. Daar zit vaak ruimte."
@@ -8898,6 +8873,21 @@
         "fragment": "U kunt erheen reizen.",
         "verwacht": "U kunt hierheen reizen.",
         "notitie": "Bij meerdere kleurcodes staat per gebied de verkorte uitleg; de volledige uitleg volgt onder Regionale risico's."
+      },
+      {
+        "regel": "kort-een-actualiteit",
+        "ernst": "let-op",
+        "bron": "MX, tab Koppen, rij In het kort",
+        "boodschap": "\"In het kort\" heeft 2 bullets die geen kleurcode uitleggen. Er hoort één actualiteit te staan, met een verwijzing naar Actueel; deze bullet is er een te veel.",
+        "fragment": "In verschillende delen van Ecuador geldt de noodtoestand door gewelddadige criminaliteit. Lees meer onder Actueel.",
+        "notitie": "Hoort deze informatie bij een rubriek, dan staat hij daar. Speelt er iets, dan komt het in de ene actualiteit bovenaan."
+      },
+      {
+        "regel": "kort-max-bullets",
+        "ernst": "fout",
+        "bron": "SJ, blok In het kort",
+        "boodschap": "\"In het kort\" heeft 5 bullets. Het sjabloon staat er maximaal 4 toe.",
+        "plek": "In het kort"
       },
       {
         "regel": "kleur-vervolg-bullet-kort",
@@ -8936,33 +8926,23 @@
       },
       {
         "regel": "woord-onbekend",
-        "ernst": "info",
+        "ernst": "let-op",
         "bron": "Tekstcontrole (SpellingSpeurneus)",
-        "boodschap": "\"Azuay\" staat niet in de woordenlijst. Waarschijnlijk een naam: controleer de schrijfwijze.",
-        "fragment": "Azuay",
+        "boodschap": "\"weerfenomeen\" staat niet in de woordenlijst.",
+        "fragment": "Door het weerfenomeen El Niño valt er in Ecuador veel meer regen dan normaal.",
         "kop": "Actueel",
         "herkomst": "aanvulling",
-        "notitie": "Plaats- en andere namen staan niet in de woordenlijst. Klopt de naam? Klik dan op \"Woord is juist\"; hij komt op de lijst met voorstellen voor de woordenlijst."
+        "notitie": "Klopt het woord wel? Klik dan op \"Woord is juist\"; het komt op de lijst met voorstellen voor regels/uitzonderingen.txt."
       },
       {
         "regel": "woord-onbekend",
-        "ernst": "info",
+        "ernst": "let-op",
         "bron": "Tekstcontrole (SpellingSpeurneus)",
-        "boodschap": "\"Bolívar\" staat niet in de woordenlijst. Waarschijnlijk een naam: controleer de schrijfwijze.",
-        "fragment": "Bolívar (kanton Las Naves)",
+        "boodschap": "\"maagdarminfecties\" staat niet in de woordenlijst.",
+        "fragment": "Zoals dengue (knokkelkoorts), malaria en maagdarminfecties.",
         "kop": "Actueel",
         "herkomst": "aanvulling",
-        "notitie": "Plaats- en andere namen staan niet in de woordenlijst. Klopt de naam? Klik dan op \"Woord is juist\"; hij komt op de lijst met voorstellen voor de woordenlijst."
-      },
-      {
-        "regel": "woord-onbekend",
-        "ernst": "info",
-        "bron": "Tekstcontrole (SpellingSpeurneus)",
-        "boodschap": "\"Cañar\" staat niet in de woordenlijst. Waarschijnlijk een naam: controleer de schrijfwijze.",
-        "fragment": "Cañar (kanton La Troncal)",
-        "kop": "Actueel",
-        "herkomst": "aanvulling",
-        "notitie": "Plaats- en andere namen staan niet in de woordenlijst. Klopt de naam? Klik dan op \"Woord is juist\"; hij komt op de lijst met voorstellen voor de woordenlijst."
+        "notitie": "Klopt het woord wel? Klik dan op \"Woord is juist\"; het komt op de lijst met voorstellen voor regels/uitzonderingen.txt."
       },
       {
         "regel": "woord-onbekend",
@@ -8983,6 +8963,14 @@
         "kop": "Actueel",
         "herkomst": "aanvulling",
         "notitie": "Plaats- en andere namen staan niet in de woordenlijst. Klopt de naam? Klik dan op \"Woord is juist\"; hij komt op de lijst met voorstellen voor de woordenlijst."
+      },
+      {
+        "regel": "zin-lijdende-vorm",
+        "ernst": "let-op",
+        "bron": "SW, Begrijpelijkheid > B1",
+        "boodschap": "Lijdende vorm: \"worden … overgedragen\". Schrijf actief.",
+        "fragment": "Ook is er een groter risico op ziektes die door muggen en water worden overgedragen.",
+        "kop": "Actueel"
       },
       {
         "regel": "zin-max-woorden",
@@ -9238,7 +9226,7 @@
         "fragment": "De periode van 365 dagen (het ‘chronologische jaar’) gaat in op de dag van uw (eerste) aankomst als toerist."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 26-06-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 10-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "EGY.xml",
@@ -9485,7 +9473,7 @@
         "fragment": "U kunt het slachtoffer worden van ‘bezness’ (liefdesfraude)."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 03-12-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 03-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "ERI.xml",
@@ -9548,7 +9536,7 @@
         "kop": "Regionale risico's"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 13-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 13-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "ESP.xml",
@@ -9678,7 +9666,7 @@
         "fragment": "Kijk in de grote steden uit voor de ‘spuugtruc’."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 03-12-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 03-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "EST.xml",
@@ -9747,7 +9735,7 @@
         "fragment": "Download daarom ook de ’Eesti’ app en zet ‘hazard alert’ aan om notificaties van de Estse overheid te ontvangen."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 24-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 24-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "ETH.xml",
@@ -10005,7 +9993,7 @@
         "fragment": "De Ethiopische overheid houdt sociale media in de gaten om verspreiding van ‘nep-nieuws’ te voorkomen."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 07-12-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 07-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "FIN.xml",
@@ -10097,7 +10085,7 @@
         "notitie": "Er staat geen spatie tussen het woord en de link. Soms valt daardoor de eerste letter van een woord buiten de link (\"K\" en dan \"ijk op de website\"), soms plakken twee woorden aan elkaar."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 17-08-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 17-08-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "FJI.xml",
@@ -10265,7 +10253,7 @@
         "fragment": "Houd bij hevige regenval ook rekening met ‘flash floods’."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 28-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 28-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "FRA.xml",
@@ -10411,7 +10399,7 @@
         "fragment": "De Franse overheid schat de kans op een terroristische aanslag op dit moment in als ‘waarschijnlijk’."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 23-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 23-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "FRO.xml",
@@ -10456,7 +10444,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 02-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 02-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "FSM.xml",
@@ -10578,7 +10566,7 @@
         "fragment": "Neem contact op met de ambassade van Micronesië in Washington D.C., Verenigde Staten"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 13-05-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 13-05-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "GAB.xml",
@@ -10660,7 +10648,7 @@
         "fragment": "Ambulance: 1300 / 01 73 30 99"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 28-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 28-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "GBR.xml",
@@ -11062,7 +11050,7 @@
         "fragment": "het grensgebied tussen de regio’s Abchazië en Zuid-Ossetië en de rest van Georgië (‘administrative boundary lines’)"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 24-06-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 24-06-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "GHA.xml",
@@ -11230,7 +11218,7 @@
         "fragment": "Pas op voor ‘love scams’."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 25-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 25-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "GIN.xml",
@@ -11339,7 +11327,7 @@
         "kop": "In het kort"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 13-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 13-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "GLP.xml",
@@ -11392,33 +11380,33 @@
         "kop": "Paspoort, ID-kaart, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 30-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 30-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "GMB.xml",
     "iso": "GMB",
     "land": "Gambia",
-    "woorden": 1466,
+    "woorden": 1398,
     "woordenlimiet": 1500,
     "kleurcodes": [
       "geel"
     ],
-    "zinnen": 94,
-    "fout": 0,
-    "letop": 9,
+    "zinnen": 85,
+    "fout": 1,
+    "letop": 6,
     "info": 3,
     "perErnst": {
-      "fout": 0,
-      "let-op": 9,
+      "fout": 1,
+      "let-op": 6,
       "info": 3
     },
     "perRegel": {
       "h3-alleen-bij-uitzondering": 1,
+      "tekst-spatie-leesteken": 1,
       "zin-frequentiewoord": 2,
-      "zin-lijdende-vorm": 4,
-      "zin-max-woorden": 3,
-      "aanhalingstekens": 1,
-      "valuta-notatie": 1
+      "zin-lijdende-vorm": 3,
+      "zin-max-woorden": 2,
+      "aanhalingstekens": 1
     },
     "teBespreken": {
       "twijfelUitSjabloon": [
@@ -11433,6 +11421,16 @@
         "boodschap": "\"Verkeersongevallen\" is bedoeld voor uitzonderingsgevallen. Klopt het dat dat hier zo is?",
         "fragment": "Verkeersongevallen",
         "notitie": "Alleen in uitzonderlijke gevallen als het risico groot is voor een grote groep Nederlanders."
+      },
+      {
+        "regel": "tekst-spatie-leesteken",
+        "ernst": "fout",
+        "bron": "Tekstcontrole (SpellingSpeurneus)",
+        "boodschap": "Er staat een spatie vóór \",\".",
+        "fragment": "Deze toeslag is omgerekend € 20␣, per persoon en moet u contant betalen.",
+        "kop": "Paspoort, visum, rijbewijs",
+        "herkomst": "aanvulling",
+        "notitie": "Een leesteken sluit aan op het woord ervoor. In dit fragment staat er ␣ op de plek van de spatie."
       },
       {
         "regel": "zin-frequentiewoord",
@@ -11483,14 +11481,6 @@
         "kop": "Wetten en gebruiken"
       },
       {
-        "regel": "zin-lijdende-vorm",
-        "ernst": "let-op",
-        "bron": "SW, Begrijpelijkheid > B1",
-        "boodschap": "Lijdende vorm: \"wordt … afgeraden\". Schrijf actief.",
-        "fragment": "Het wordt afgeraden deze boot te nemen.",
-        "kop": "Verkeersongevallen"
-      },
-      {
         "regel": "zin-max-woorden",
         "ernst": "let-op",
         "bron": "SW, Begrijpelijkheid > B1",
@@ -11499,29 +11489,14 @@
         "kop": "Paspoort, visum, rijbewijs"
       },
       {
-        "regel": "zin-max-woorden",
-        "ernst": "let-op",
-        "bron": "SW, Begrijpelijkheid > B1",
-        "boodschap": "Deze zin telt 20 woorden. Maximaal 15.",
-        "fragment": "Deze toeslag is 20 euro, 20 Amerikaanse dollar of 1.000 Gambiaanse dalasi per persoon en moet u contant betalen.",
-        "kop": "Paspoort, visum, rijbewijs"
-      },
-      {
         "regel": "aanhalingstekens",
         "ernst": "info",
         "bron": "SW, Schrijfregels > Aanhalingstekens",
         "boodschap": "Enkele aanhalingstekens om ‘Hulp’. Dat mag alleen als het echt niet zonder kan. Is het een term die de lezer misschien niet kent? Dan hoort er direct een korte uitleg bij.",
         "fragment": "‘Hulp’ van jonge mannen"
-      },
-      {
-        "regel": "valuta-notatie",
-        "ernst": "let-op",
-        "bron": "SW, Schrijfregels > Euro's / Valuta",
-        "boodschap": "\"20 euro\" schrijven als € met spatie en hele getallen zonder nullen of streepjes, bijvoorbeeld € 9 of € 15,86.",
-        "fragment": "Deze toeslag is 20 euro, 20 Amerikaanse dollar of 1."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 20-05-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 10-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "GNB.xml",
@@ -11586,7 +11561,7 @@
         "kop": "Actueel"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 12-06-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 12-06-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "GNQ.xml",
@@ -11622,7 +11597,7 @@
         "kop": "Natuurgeweld"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 02-12-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 02-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "GRC.xml",
@@ -11778,7 +11753,7 @@
         "kop": "Paspoort, ID-kaart, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 02-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 02-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "GRD.xml",
@@ -11842,7 +11817,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 21-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 21-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "GRL.xml",
@@ -11912,7 +11887,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 14-08-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 14-08-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "GTM.xml",
@@ -12146,7 +12121,7 @@
         "fragment": "Facebook-pagina met verkeersinformatie van de overheid"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 18-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 18-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "GUF.xml",
@@ -12259,7 +12234,7 @@
         "kop": "Reisvaccinaties"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 09-12-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 09-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "GUY.xml",
@@ -12407,7 +12382,7 @@
         "kop": "In geval van nood"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 25-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 25-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "HKG.xml",
@@ -12530,7 +12505,7 @@
         "kop": "Natuurgeweld"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 12-06-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 12-06-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "HND.xml",
@@ -12662,7 +12637,7 @@
         "kop": "Regionale risico's"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 07-08-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 07-08-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "HRV.xml",
@@ -12760,7 +12735,7 @@
         "fragment": "Bos- en natuurbranden"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 27-08-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 27-08-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "HTI.xml",
@@ -12890,7 +12865,7 @@
         "fragment": "Alleen kleine regionale luchtvaartmaatschappijen voeren nog een beperkt aantal vluchten uit vanaf het vliegveld Cap-Haïtien."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 27-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 27-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "HUN.xml",
@@ -12937,7 +12912,7 @@
         "kop": "In geval van nood"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 31-08-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 31-08-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "IDN.xml",
@@ -13318,7 +13293,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 20-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 20-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "IND.xml",
@@ -13868,7 +13843,7 @@
         "fragment": "U kunt uw visum verlengen via de Indian Bureau of Immigration / Foreigners Regional Registration Office (FRRO)."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "IRL.xml",
@@ -13972,7 +13947,7 @@
         "kop": "Natuurgeweld"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 29-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 29-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "IRN.xml",
@@ -14350,7 +14325,7 @@
         "kop": "Actueel"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 25-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 25-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "IRQ.xml",
@@ -14655,7 +14630,7 @@
         "fragment": "Algemeen alarmnummer: +964 (0) 751 501 9756 (alleen in de provincie Erbil)"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 25-06-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 25-06-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "ISL.xml",
@@ -14772,7 +14747,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 21-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 21-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "ISR.xml",
@@ -15002,7 +14977,7 @@
         "fragment": "Neem voor vertrek naar Israël contact op met de ambassade van Israël in Den Haag"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 24-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 24-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "ITA.xml",
@@ -15142,7 +15117,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 22-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 22-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "JAM.xml",
@@ -15236,7 +15211,7 @@
         "fragment": "Neem hiervoor contact op met de ambassade van Jamaica in Brussel, België"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 02-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 02-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "JOR.xml",
@@ -15488,7 +15463,7 @@
         "fragment": "Droge ‘wadi’s’ (valleien) lopen dan snel onder water."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 08-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 08-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "JPN.xml",
@@ -15629,7 +15604,7 @@
         "fragment": "U mag in Japan maximaal 120 ml per maand aan e-sigarettenvloeistof bij u hebben voor eigen gebruik."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 16-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 16-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "KAZ.xml",
@@ -15716,7 +15691,7 @@
         "fragment": "In maart 2026 is in Kazachstan wetgeving van kracht die gericht is op het tegengaan van wat de autoriteiten beschouwen als ‘lhbtiq+-propaganda’."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 03-12-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 03-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "KEN.xml",
@@ -15954,7 +15929,7 @@
         "fragment": "Kijk dan uit voor ‘carjacking’."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 20-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 20-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "KGZ.xml",
@@ -16010,7 +15985,7 @@
         "kop": "Natuurgeweld"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 20-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 20-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "KHM.xml",
@@ -16328,7 +16303,7 @@
         "fragment": "Of gaat u reizen met de bus of motortaxi (‘motodop’)?"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 10-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 10-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "KIR.xml",
@@ -16440,7 +16415,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 24-04-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 24-04-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "KNA.xml",
@@ -16659,7 +16634,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 09-12-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 09-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "KWT.xml",
@@ -16795,7 +16770,7 @@
         "fragment": "Koeweit erkent alleen paspoorten die het geslacht aangeven met de letters ‘M’ (man) of ‘F’ (vrouw)."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 27-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 27-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "LAO.xml",
@@ -17112,7 +17087,7 @@
         "fragment": "Ook bieden personen die ‘samenwerken’ met de lokale politie soms drugs aan op straat en in bars, om toeristen in de val te lokken."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "LBN.xml",
@@ -17368,7 +17343,7 @@
         "fragment": "Diefstal uit en van auto’s (‘carjacking’) komt voor."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 30-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 30-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "LBR.xml",
@@ -17469,7 +17444,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 23-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 23-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "LBY.xml",
@@ -17626,7 +17601,7 @@
         "kop": "Geldzaken"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 24-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 24-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "LCA.xml",
@@ -17734,7 +17709,7 @@
         "kop": "Natuurgeweld"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 24-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 24-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "LKA.xml",
@@ -17979,7 +17954,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 14-09-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 14-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "LSO.xml",
@@ -18026,7 +18001,7 @@
         "kop": "Natuurgeweld"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 08-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 08-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "LTU.xml",
@@ -18099,30 +18074,29 @@
         "kop": "Wetten en gebruiken"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 11-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 11-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "LUX.xml",
     "iso": "LUX",
     "land": "Luxemburg",
-    "woorden": 686,
+    "woorden": 681,
     "woordenlimiet": 1500,
     "kleurcodes": [
       "groen"
     ],
     "zinnen": 32,
     "fout": 0,
-    "letop": 4,
+    "letop": 2,
     "info": 0,
     "perErnst": {
       "fout": 0,
-      "let-op": 4,
+      "let-op": 2,
       "info": 0
     },
     "perRegel": {
       "reisverzekering-vaste-tekst": 1,
-      "zin-lijdende-vorm": 2,
-      "zin-max-woorden": 1
+      "zin-lijdende-vorm": 1
     },
     "teBespreken": {
       "twijfelUitSjabloon": []
@@ -18133,7 +18107,7 @@
         "ernst": "let-op",
         "bron": "SJ, blok Reisverzekering",
         "boodschap": "De openingstekst over de reisverzekering wijkt af van de vaste tekst in het nieuwe format.",
-        "fragment": "Sluit altijd een goede reisverzekering af die de extra kosten dekt van bijvoorbeeld ziekenhuisopname, of als u naar Nederland moet worden vervoerd (repatriëring). Uw basiszorgverzekering vergoedt deze kosten niet altijd 100 procent.",
+        "fragment": "Sluit altijd een goede reisverzekering af die de extra kosten dekt. Bijvoorbeeld van ziekenhuisopname, of als u naar Nederland moet worden vervoerd (repatriëring). Uw basiszorgverzekering vergoedt deze kosten niet altijd 100 procent.",
         "verwacht": "Sluit altijd een goede reisverzekering af die extra kosten dekt. Bijvoorbeeld van ziekenhuisopname, of als u naar Nederland moet worden vervoerd (repatriëring). Uw basiszorgverzekering vergoedt deze kosten niet altijd 100 procent."
       },
       {
@@ -18143,25 +18117,9 @@
         "boodschap": "Lijdende vorm: \"worden … gearresteerd\". Schrijf actief.",
         "fragment": "U kunt worden gearresteerd en een hoge boete krijgen.",
         "kop": "Wetten en gebruiken"
-      },
-      {
-        "regel": "zin-max-woorden",
-        "ernst": "let-op",
-        "bron": "SW, Begrijpelijkheid > B1",
-        "boodschap": "Deze zin telt 23 woorden. Maximaal 15.",
-        "fragment": "Sluit altijd een goede reisverzekering af die de extra kosten dekt van bijvoorbeeld ziekenhuisopname, of als u naar Nederland moet worden vervoerd (repatriëring).",
-        "kop": "Reisverzekering"
-      },
-      {
-        "regel": "zin-lijdende-vorm",
-        "ernst": "let-op",
-        "bron": "SW, Begrijpelijkheid > B1",
-        "boodschap": "Lijdende vorm: \"worden … vervoerd\". Schrijf actief.",
-        "fragment": "Sluit altijd een goede reisverzekering af die de extra kosten dekt van bijvoorbeeld ziekenhuisopname, of als u naar Nederland moet worden vervoerd (repatriëring).",
-        "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 01-06-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 10-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "LVA.xml",
@@ -18233,7 +18191,7 @@
         "kop": "Natuurgeweld"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 26-06-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 26-06-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MAC.xml",
@@ -18347,7 +18305,7 @@
         "kop": "Natuurgeweld"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 12-06-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 12-06-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MAR.xml",
@@ -18549,7 +18507,7 @@
         "fragment": "Wilt u samen met uw echtgenoot of partner in een hotel of andere accommodatie verblijven?"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 30-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 30-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MCO.xml",
@@ -18585,7 +18543,7 @@
         "verwacht": "Neem contact op met de lokale autoriteiten, uw accommodatie of reisorganisatie als u een vraag heeft over de actuele situatie."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 01-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 01-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MDA.xml",
@@ -18699,7 +18657,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 23-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 23-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MDG.xml",
@@ -18796,7 +18754,7 @@
         "fragment": "Vliegreis via Midden-Oosten"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 04-12-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 04-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MDV.xml",
@@ -18933,7 +18891,7 @@
         "kop": "Reisvaccinaties"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MEX.xml",
@@ -19297,7 +19255,7 @@
         "fragment": "In de steden van Mexico is er risico op ‘express’-ontvoeringen."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 26-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 26-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MHL.xml",
@@ -19406,7 +19364,7 @@
         "fragment": "Neem contact op met het Ministerie van Immigratie van de Marshalleilanden"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 22-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 22-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MKD.xml",
@@ -19619,7 +19577,7 @@
         "kop": "Actueel"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 12-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 12-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MLT.xml",
@@ -19724,7 +19682,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 23-06-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 23-06-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MMR.xml",
@@ -19998,7 +19956,7 @@
         "fragment": "Hier zijn drugsbendes actief en ‘scamming kartels’."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 11-08-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 11-08-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MNE.xml",
@@ -20103,7 +20061,7 @@
         "kop": "Paspoort, ID-kaart, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 14-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 14-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MNG.xml",
@@ -20215,7 +20173,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 28-08-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 28-08-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MOZ.xml",
@@ -20388,7 +20346,7 @@
         "notitie": "De link begint met een spatie. Op de pagina ziet niemand dat, maar het klikvlak loopt een teken te ver naar links."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 24-08-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 24-08-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MRT.xml",
@@ -20551,7 +20509,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 26-05-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 26-05-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MSR.xml",
@@ -20641,7 +20599,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 21-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 21-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MTQ.xml",
@@ -20708,7 +20666,7 @@
         "kop": "In geval van nood"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 08-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 08-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MUS.xml",
@@ -20812,7 +20770,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MWI.xml",
@@ -20893,7 +20851,7 @@
         "kop": "Reisvaccinaties"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 14-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 14-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "MYS.xml",
@@ -20998,7 +20956,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "NAM.xml",
@@ -21072,7 +21030,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 01-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 01-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "NCL.xml",
@@ -21126,7 +21084,7 @@
         "kop": "Natuurgeweld"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 09-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 09-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "NER.xml",
@@ -21219,7 +21177,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 09-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 09-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "NGA.xml",
@@ -21424,7 +21382,7 @@
         "kop": "Regionale risico's"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 06-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 06-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "NIC.xml",
@@ -21704,7 +21662,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 15-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 15-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "NIU.xml",
@@ -21785,7 +21743,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 24-04-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 24-04-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "NOR.xml",
@@ -21911,7 +21869,7 @@
         "kop": "Actueel"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 05-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 05-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "NRU.xml",
@@ -22072,7 +22030,7 @@
         "fragment": "neem contact op met het consulaat-generaal van Naoero in Brisbane, Australië"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 03-04-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 03-04-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "NZL.xml",
@@ -22243,7 +22201,7 @@
         "kop": "Reisvaccinaties"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "OMN.xml",
@@ -22447,7 +22405,7 @@
         "fragment": "Deze ‘flash floods’ sleuren alles mee en zijn vaak dodelijk."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 08-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 08-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "PAK.xml",
@@ -22729,7 +22687,7 @@
         "fragment": "U heeft mogelijk een ‘Non-Objection Certificate’ (NOC) nodig."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "PAN.xml",
@@ -22904,7 +22862,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 12-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 12-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "PCN.xml",
@@ -23023,20 +22981,20 @@
     "bestand": "PER.xml",
     "iso": "PER",
     "land": "Peru",
-    "woorden": 2461,
+    "woorden": 2403,
     "woordenlimiet": 2000,
     "kleurcodes": [
       "rood",
       "oranje",
       "geel"
     ],
-    "zinnen": 137,
+    "zinnen": 131,
     "fout": 2,
-    "letop": 38,
+    "letop": 37,
     "info": 7,
     "perErnst": {
       "fout": 2,
-      "let-op": 38,
+      "let-op": 37,
       "info": 7
     },
     "perRegel": {
@@ -23049,9 +23007,9 @@
       "medicijnen-voldoende": 1,
       "paspoort-geldigheid": 1,
       "rubrieken-max": 1,
-      "woord-onbekend": 1,
-      "zin-max-woorden": 21,
+      "woord-onbekend": 3,
       "zin-lijdende-vorm": 9,
+      "zin-max-woorden": 18,
       "zin-twijfeltaal": 2,
       "zin-frequentiewoord": 5
     },
@@ -23063,7 +23021,7 @@
         "regel": "doc-woordenaantal",
         "ernst": "fout",
         "bron": "MX, tab Richtlijn woordenaantal",
-        "boodschap": "Het advies telt 2461 woorden. De richtlijn is minder dan 2000 bij meerdere kleurcodes.",
+        "boodschap": "Het advies telt 2403 woorden. De richtlijn is minder dan 2000 bij meerdere kleurcodes.",
         "detail": [
           "Paspoort, visum, rijbewijs (322 woorden)",
           "Criminaliteit (256 woorden)",
@@ -23140,6 +23098,26 @@
         "regel": "woord-onbekend",
         "ernst": "let-op",
         "bron": "Tekstcontrole (SpellingSpeurneus)",
+        "boodschap": "\"weerfenomeen\" staat niet in de woordenlijst.",
+        "fragment": "Door het weerfenomeen El Niño valt er in Peru veel meer regen dan normaal.",
+        "kop": "Actueel",
+        "herkomst": "aanvulling",
+        "notitie": "Klopt het woord wel? Klik dan op \"Woord is juist\"; het komt op de lijst met voorstellen voor regels/uitzonderingen.txt."
+      },
+      {
+        "regel": "woord-onbekend",
+        "ernst": "let-op",
+        "bron": "Tekstcontrole (SpellingSpeurneus)",
+        "boodschap": "\"maagdarminfecties\" staat niet in de woordenlijst.",
+        "fragment": "Zoals dengue (knokkelkoorts), malaria en maagdarminfecties.",
+        "kop": "Actueel",
+        "herkomst": "aanvulling",
+        "notitie": "Klopt het woord wel? Klik dan op \"Woord is juist\"; het komt op de lijst met voorstellen voor regels/uitzonderingen.txt."
+      },
+      {
+        "regel": "woord-onbekend",
+        "ernst": "let-op",
+        "bron": "Tekstcontrole (SpellingSpeurneus)",
         "boodschap": "\"Huallaga-rivier\" is in SpellingSpeurneus als verkeerd gespelde naam aangewezen.",
         "fragment": "Kleurcode oranje geldt voor het grensgebied tussen Peru en Colombia, en het gebied langs de Huallaga-rivier in de Huánuco-regio. Reis alleen hierheen als het noodzakelijk is. Het is niet veilig er op vakantie te gaan.",
         "kop": "In het kort",
@@ -23147,19 +23125,11 @@
         "notitie": "De redactie heeft deze naam in SpellingSpeurneus naar de spelfouten verplaatst. Klopt hij toch? Zet hem daar terug."
       },
       {
-        "regel": "zin-max-woorden",
+        "regel": "zin-lijdende-vorm",
         "ernst": "let-op",
         "bron": "SW, Begrijpelijkheid > B1",
-        "boodschap": "Deze zin telt 16 woorden. Maximaal 15.",
-        "fragment": "In verschillende regio’s van Peru is door zware regenval een groot risico op overstromingen en aardverschuivingen.",
-        "kop": "Actueel"
-      },
-      {
-        "regel": "zin-max-woorden",
-        "ernst": "let-op",
-        "bron": "SW, Begrijpelijkheid > B1",
-        "boodschap": "Deze zin telt 16 woorden. Maximaal 15.",
-        "fragment": "Dit geldt vooral voor wegen van en naar Arequipa, maar ook voor andere delen van Peru.",
+        "boodschap": "Lijdende vorm: \"worden … overgedragen\". Schrijf actief.",
+        "fragment": "Ook is er een groter risico op ziektes die door muggen en water worden overgedragen.",
         "kop": "Actueel"
       },
       {
@@ -23241,22 +23211,6 @@
         "boodschap": "\"regelmatig\" zegt hoe vaak iets gebeurt. Klopt dat hier, of kan het stelliger?",
         "fragment": "In Peru zijn regelmatig protestacties, stakingen en demonstraties, vooral in de grotere steden.",
         "kop": "Demonstraties"
-      },
-      {
-        "regel": "zin-lijdende-vorm",
-        "ernst": "let-op",
-        "bron": "SW, Begrijpelijkheid > B1",
-        "boodschap": "Lijdende vorm: \"worden … afgesloten\". Schrijf actief.",
-        "fragment": "Doorgaande wegen en treinverbindingen worden dan afgesloten.",
-        "kop": "Natuurgeweld"
-      },
-      {
-        "regel": "zin-max-woorden",
-        "ernst": "let-op",
-        "bron": "SW, Begrijpelijkheid > B1",
-        "boodschap": "Deze zin telt 17 woorden. Maximaal 15.",
-        "fragment": "Hierdoor kan het in verschillende delen van Peru veel en hard regenen, vooral tussen december en april.",
-        "kop": "Natuurgeweld"
       },
       {
         "regel": "zin-max-woorden",
@@ -23443,7 +23397,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 27-08-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 10-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "PHL.xml",
@@ -24000,7 +23954,7 @@
         "fragment": "Neem alleen ‘koraal-veilige’ zonnebrandmiddelen mee of koop deze in winkels in Palau."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 11-05-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 11-05-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "PNG.xml",
@@ -24382,7 +24336,7 @@
         "kop": "Criminaliteit"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 25-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 25-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "PRI.xml",
@@ -24626,7 +24580,7 @@
         "kop": "In geval van nood"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 17-08-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 17-08-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "PRT.xml",
@@ -24706,7 +24660,7 @@
         "fragment": "Bekijk actuele adviezen"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 27-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 27-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "PRY.xml",
@@ -24807,7 +24761,7 @@
         "kop": "Reisvaccinaties"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 25-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 25-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "PSE.xml",
@@ -25074,7 +25028,7 @@
         "fragment": "contactgegevens van de Nederlandse vertegenwoordiging in de Palestijnse Gebieden"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 24-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 24-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "PYF.xml",
@@ -25194,7 +25148,7 @@
         "fragment": "Houd bij hevige regenval op bergachtige eilanden, zoals Tahiti en Moorea, ook rekening met ‘flash floods’."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 08-12-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 08-12-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "QAT.xml",
@@ -25420,7 +25374,7 @@
         "kop": "Natuurgeweld"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 30-01-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 30-01-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "ROU.xml",
@@ -25709,7 +25663,7 @@
         "fragment": "Wat kunt u doen bij natuurgeweld?"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 18-09-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 18-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "RUS.xml",
@@ -26020,7 +25974,7 @@
         "fragment": "Bij aankomst in Rusland ontvangt u van de grenspolitie een ‘migration card’ (een klein wit kaartje)."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 21-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 21-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "RWA.xml",
@@ -26253,7 +26207,7 @@
         "fragment": "Dit vindt elke laatste zaterdag van de maand plaats tussen 07."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 15-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 15-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "SAU.xml",
@@ -26608,7 +26562,7 @@
         "fragment": "Diefstal en ‘carjacking’"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 22-09-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 22-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "SEN.xml",
@@ -26757,7 +26711,7 @@
         "fragment": "Na registratie ontvangt u een ‘carte d’identité d’étranger’."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 01-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 01-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "SGP.xml",
@@ -27152,7 +27106,7 @@
         "fragment": "Na hevige regen kunnen overstromingen en ‘flash floods’ voorkomen op de Salomonseilanden."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 21-09-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 21-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "SLE.xml",
@@ -27391,7 +27345,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 19-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 19-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "SMR.xml",
@@ -27465,7 +27419,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 11-06-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 11-06-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "SOM.xml",
@@ -27865,7 +27819,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 31-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 31-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "STP.xml",
@@ -27944,7 +27898,7 @@
         "fragment": "Neem contact op met de ambassade van Sao Tomé en Principe in Brussel, België"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 28-08-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 28-08-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "SUR.xml",
@@ -28099,7 +28053,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 16-10-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 16-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "SVK.xml",
@@ -28170,7 +28124,7 @@
         "fragment": "Registreer u bij het kantoor voor registratie van buitenlandse inwoners (“foreign police”) in de regio waar u verblijft."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 04-09-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 04-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "SVN.xml",
@@ -28241,7 +28195,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 15-07-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 15-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "SWE.xml",
@@ -28409,7 +28363,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 08-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 08-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "SXM.xml",
@@ -28513,7 +28467,7 @@
         "kop": "Reisvaccinaties"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 13-08-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 13-08-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "SYC.xml",
@@ -28559,7 +28513,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "SYR.xml",
@@ -28754,7 +28708,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 24-09-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 24-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "TCA.xml",
@@ -28864,7 +28818,7 @@
         "notitie": "Er staat geen spatie tussen het woord en de link. Soms valt daardoor de eerste letter van een woord buiten de link (\"K\" en dan \"ijk op de website\"), soms plakken twee woorden aan elkaar."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 05-01-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 05-01-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "TCD.xml",
@@ -29027,7 +28981,7 @@
         "kop": "Regionale risico's"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 15-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 15-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "TGO.xml",
@@ -29646,7 +29600,7 @@
         "fragment": "Een visa-run is maximaal twee keer per jaar toegestaan."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 30-11-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 30-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "TJK.xml",
@@ -29740,7 +29694,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 25-11-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 25-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "TKL.xml",
@@ -30208,7 +30162,7 @@
         "fragment": "Neem contact op met de ambassade van Tonga in Londen, Verenigd Koninkrijk"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 24-04-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 24-04-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "TTO.xml",
@@ -30287,7 +30241,7 @@
         "fragment": "Neem contact op met de ambassade van Trinidad en Tobago in Brussel, België"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 25-09-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 25-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "TUN.xml",
@@ -30476,7 +30430,7 @@
         "kop": "Medicijnen"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 17-09-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 17-09-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "TUR.xml",
@@ -30838,7 +30792,7 @@
         "fragment": "De Turkse wet tegen desinformatie bepaalt dat het delen van ‘opzettelijk misleidende informatie die de veiligheid, openbare orde en volksgezondheid in gevaar brengt’ strafbaar is."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 16-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 16-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "TUV.xml",
@@ -30910,7 +30864,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 24-04-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 24-04-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "TWN.xml",
@@ -31532,7 +31486,7 @@
         "fragment": "U heeft ook een ‘approval letter’ nodig."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 15-10-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 15-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "UKR.xml",
@@ -32026,7 +31980,7 @@
         "fragment": "contactgegevens van de Nederlandse ambassade en consulaten-generaal in de VS"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 03-11-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 03-11-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "UZB.xml",
@@ -32088,7 +32042,7 @@
         "kop": "In het kort"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 15-07-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 15-07-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "VCT.xml",
@@ -32175,7 +32129,7 @@
         "fragment": "Neem contact op met de ambassade van Saint Vincent en de Grenadines in Brussel, België"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 08-10-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 08-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "VEN.xml",
@@ -32587,7 +32541,7 @@
         "kop": "Paspoort, visum, rijbewijs"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 27-10-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 27-10-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "VIR.xml",
@@ -33240,7 +33194,7 @@
         "fragment": "Na hevige regen kunnen overstromingen en ‘flash floods’ voorkomen in Vanuatu."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 23-01-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 23-01-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "WLF.xml",
@@ -33294,7 +33248,7 @@
         "kop": "Reisverzekering"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 24-04-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 24-04-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "WSM.xml",
@@ -33339,7 +33293,7 @@
         "verwacht": "Uw Nederlandse paspoort (of ID-kaart) moet nog minimaal … maanden geldig zijn op het moment van aankomst in / vertrek uit het land."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 24-04-2026 | Nog steeds geldig op: 09-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 24-04-2026 | Nog steeds geldig op: 10-12-2026"
   },
   {
     "bestand": "YEM.xml",
@@ -34040,6 +33994,6 @@
         "kop": "Reisvaccinaties"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 30-06-2026 | Nog steeds geldig op: 08-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 30-06-2026 | Nog steeds geldig op: 10-12-2026"
   }
 ]

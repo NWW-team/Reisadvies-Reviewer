@@ -1,13 +1,13 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-12-10 over 226 reisadviezen.
+Gedraaid op 2026-12-11 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
-- **82** van de 226 adviezen hebben geen enkele harde fout.
+- **83** van de 226 adviezen hebben geen enkele harde fout.
 - **46** adviezen zitten boven de woordenlimiet.
 - Gemiddeld 1.0 eigen fouten per advies, los van wat uit de standaardtekst komt.
-- **112** van de 3223 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
+- **112** van de 3212 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
 
 ## Zit in de standaardtekst
 
@@ -16,7 +16,7 @@ de standaardtekst lost ze allemaal tegelijk op.
 
 | regel | in hoeveel adviezen | wat |
 |---|---:|---|
-| `natuurgeweld-contact` | 105 | De zin over contact met de lokale autoriteiten wijkt af van het sjabloon. |
+| `natuurgeweld-contact` | 104 | De zin over contact met de lokale autoriteiten wijkt af van het sjabloon. |
 | `h4-niet-melden` | 49 | "Foto’s maken" gaat over foto's maken, en dat hoort niet in een reisadvies. |
 
 ## Per soort bevinding
@@ -26,24 +26,24 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
-| rood — fout | 273 | 144 |
-| geel/oranje — let op | 2254 | 225 |
-| grijs — ter overweging | 696 | 182 |
+| rood — fout | 272 | 143 |
+| geel/oranje — let op | 2245 | 225 |
+| grijs — ter overweging | 695 | 182 |
 
 ## Per regel
 
 | regel | adviezen | bevindingen |
 |---|---:|---:|
-| `zin-max-woorden` | 212 | 1204 |
+| `zin-max-woorden` | 212 | 1196 |
 | `zin-lijdende-vorm` | 159 | 403 |
 | `zin-frequentiewoord` | 144 | 411 |
-| `natuurgeweld-contact` | 120 | 120 |
-| `zin-twijfeltaal` | 100 | 166 |
+| `natuurgeweld-contact` | 119 | 119 |
+| `zin-twijfeltaal` | 99 | 165 |
 | `h4-niet-melden` | 64 | 65 |
 | `aanhalingstekens` | 52 | 83 |
 | `doc-woordenaantal` | 46 | 46 |
 | `link-tekstlengte` | 43 | 48 |
-| `kleur-variant` | 43 | 49 |
+| `kleur-variant` | 42 | 48 |
 | `h3-alleen-bij-uitzondering` | 41 | 41 |
 | `rubrieken-max` | 39 | 39 |
 | `regionaal-gebiedenzin` | 32 | 32 |

@@ -1,6 +1,6 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-12-11 over 226 reisadviezen.
+Gedraaid op 2026-12-12 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 

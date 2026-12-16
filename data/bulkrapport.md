@@ -5,9 +5,9 @@ Gedraaid op 2026-12-16 over 226 reisadviezen.
 ## Hoe groot is de achterstand
 
 - **83** van de 226 adviezen hebben geen enkele harde fout.
-- **46** adviezen zitten boven de woordenlimiet.
+- **48** adviezen zitten boven de woordenlimiet.
 - Gemiddeld 1.0 eigen fouten per advies, los van wat uit de standaardtekst komt.
-- **112** van de 3210 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
+- **116** van de 3216 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
 
 ## Zit in de standaardtekst
 
@@ -27,8 +27,8 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
 | rood — fout | 272 | 143 |
-| geel/oranje — let op | 2243 | 225 |
-| grijs — ter overweging | 695 | 182 |
+| geel/oranje — let op | 2245 | 225 |
+| grijs — ter overweging | 699 | 182 |
 
 ## Per regel
 
@@ -38,17 +38,17 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `zin-lijdende-vorm` | 158 | 402 |
 | `zin-frequentiewoord` | 144 | 411 |
 | `natuurgeweld-contact` | 119 | 119 |
-| `zin-twijfeltaal` | 99 | 165 |
+| `zin-twijfeltaal` | 100 | 167 |
 | `h4-niet-melden` | 64 | 65 |
 | `aanhalingstekens` | 52 | 83 |
-| `doc-woordenaantal` | 46 | 46 |
+| `doc-woordenaantal` | 48 | 48 |
 | `link-tekstlengte` | 43 | 48 |
-| `kleur-variant` | 42 | 48 |
+| `kleur-variant` | 41 | 46 |
 | `h3-alleen-bij-uitzondering` | 41 | 41 |
 | `rubrieken-max` | 39 | 39 |
 | `regionaal-gebiedenzin` | 32 | 32 |
 | `reisverzekering-vaste-tekst` | 31 | 31 |
-| `woord-onbekend` | 29 | 56 |
+| `woord-onbekend` | 30 | 60 |
 | `paspoort-geldigheid` | 28 | 28 |
 | `kinderen-paspoort` | 27 | 27 |
 | `rubriek-vrij-te-hoog` | 27 | 27 |

@@ -1,11 +1,43 @@
 {
-  "uitgevoerd": "2026-12-16T01:41:57.786Z",
+  "uitgevoerd": "2026-12-16T16:25:54.968Z",
   "gevraagd": 227,
-  "gelukt": 226,
+  "gelukt": 218,
   "mislukt": [
     {
       "iso": "VAT",
       "reden": "404 op zowel ISO-code als locationKey"
+    },
+    {
+      "iso": "TLS",
+      "reden": "HTTP 429"
+    },
+    {
+      "iso": "ARE",
+      "reden": "HTTP 429"
+    },
+    {
+      "iso": "GBR",
+      "reden": "HTTP 429"
+    },
+    {
+      "iso": "UZB",
+      "reden": "HTTP 429"
+    },
+    {
+      "iso": "VUT",
+      "reden": "HTTP 429"
+    },
+    {
+      "iso": "YEM",
+      "reden": "HTTP 429"
+    },
+    {
+      "iso": "BQ-SE",
+      "reden": "HTTP 429"
+    },
+    {
+      "iso": "RS-KM",
+      "reden": "HTTP 429"
     }
   ]
 }

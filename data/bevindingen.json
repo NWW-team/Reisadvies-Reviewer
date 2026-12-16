@@ -15974,31 +15974,33 @@
     "bestand": "KHM.xml",
     "iso": "KHM",
     "land": "Cambodja",
-    "woorden": 1980,
+    "woorden": 2047,
     "woordenlimiet": 2000,
     "kleurcodes": [
       "rood",
       "oranje",
       "geel"
     ],
-    "zinnen": 113,
-    "fout": 2,
-    "letop": 23,
-    "info": 10,
+    "zinnen": 117,
+    "fout": 1,
+    "letop": 25,
+    "info": 12,
     "perErnst": {
-      "fout": 2,
-      "let-op": 23,
-      "info": 10
+      "fout": 1,
+      "let-op": 25,
+      "info": 12
     },
     "perRegel": {
-      "kleur-variant": 2,
+      "doc-woordenaantal": 1,
       "kleur-vervolg-bullet-kort": 1,
       "h3-alleen-bij-uitzondering": 1,
       "regionaal-gebiedenzin": 1,
       "rubrieken-max": 1,
-      "zin-max-woorden": 13,
+      "woord-onbekend": 2,
+      "zin-max-woorden": 14,
       "zin-frequentiewoord": 8,
       "zin-lijdende-vorm": 6,
+      "zin-twijfeltaal": 1,
       "aanhalingstekens": 2
     },
     "teBespreken": {
@@ -16006,22 +16008,16 @@
     },
     "bevindingen": [
       {
-        "regel": "kleur-variant",
+        "regel": "doc-woordenaantal",
         "ernst": "fout",
-        "bron": "MX, tab Kleurcode-teksten",
-        "boodschap": "De uitleg bij kleurcode rood wijkt af van de vaste tekst.",
-        "fragment": "Wat uw situatie ook is: reis er niet heen.",
-        "verwacht": "Wat uw situatie ook is: reis niet hierheen.",
-        "notitie": "Bij meerdere kleurcodes staat per gebied de verkorte uitleg; de volledige uitleg volgt onder Regionale risico's."
-      },
-      {
-        "regel": "kleur-variant",
-        "ernst": "fout",
-        "bron": "MX, tab Kleurcode-teksten",
-        "boodschap": "Dit advies heeft meerdere kleurcodes, dus bij geel hoort de verkorte variant. Nu staat de volledige uitleg er. Er staat \"erheen\", er hoort \"hierheen\" te staan.",
-        "fragment": "U kunt erheen reizen.",
-        "verwacht": "U kunt hierheen reizen.",
-        "notitie": "Bij meerdere kleurcodes staat per gebied de verkorte uitleg; de volledige uitleg volgt onder Regionale risico's."
+        "bron": "MX, tab Richtlijn woordenaantal",
+        "boodschap": "Het advies telt 2047 woorden. De richtlijn is minder dan 2000 bij meerdere kleurcodes.",
+        "detail": [
+          "Paspoort, visum, rijbewijs (323 woorden)",
+          "Wetten en gebruiken (247 woorden)",
+          "In geval van nood (225 woorden)"
+        ],
+        "notitie": "De tool wijst de langste blokken aan maar schrapt niet zelf: wat weg kan is een inhoudelijke keuze."
       },
       {
         "regel": "kleur-vervolg-bullet-kort",
@@ -16056,6 +16052,26 @@
         "plek": "Welke veiligheidsrisico's zijn er in Cambodja?"
       },
       {
+        "regel": "woord-onbekend",
+        "ernst": "let-op",
+        "bron": "Tekstcontrole (SpellingSpeurneus)",
+        "boodschap": "\"overstay\" staat niet in de woordenlijst.",
+        "fragment": "U kunt een boete of gevangenisstraf krijgen als u geen geldig visum heeft (overstay).",
+        "kop": "Paspoort, visum, rijbewijs",
+        "herkomst": "aanvulling",
+        "notitie": "Klopt het woord wel? Klik dan op \"Woord is juist\"; het komt op de lijst met voorstellen voor regels/uitzonderingen.txt."
+      },
+      {
+        "regel": "woord-onbekend",
+        "ernst": "info",
+        "bron": "Tekstcontrole (SpellingSpeurneus)",
+        "boodschap": "\"Overstay\" staat niet in de woordenlijst. Waarschijnlijk een naam: controleer de schrijfwijze.",
+        "fragment": "Overstay",
+        "kop": "Paspoort, visum, rijbewijs",
+        "herkomst": "aanvulling",
+        "notitie": "Plaats- en andere namen staan niet in de woordenlijst. Klopt de naam? Klik dan op \"Woord is juist\"; hij komt op de lijst met voorstellen voor de woordenlijst."
+      },
+      {
         "regel": "zin-max-woorden",
         "ernst": "let-op",
         "bron": "SW, Begrijpelijkheid > B1",
@@ -16070,6 +16086,14 @@
         "boodschap": "Deze zin telt 20 woorden. Maximaal 15.",
         "fragment": "Kleurcode oranje geldt voor het grensgebied tussen Cambodja en Thailand: de strook van 5 tot 20 kilometer vanaf de grens.",
         "kop": "Regionale risico's"
+      },
+      {
+        "regel": "zin-max-woorden",
+        "ernst": "let-op",
+        "bron": "SW, Begrijpelijkheid > B1",
+        "boodschap": "Deze zin telt 18 woorden. Maximaal 15.",
+        "fragment": "Houd rekening met oplichting, zakkenrollers en diefstal, vooral in de grote steden zoals Phnom Penh en Siem Reap.",
+        "kop": "Criminaliteit"
       },
       {
         "regel": "zin-max-woorden",
@@ -16240,6 +16264,14 @@
         "kop": "Verkeersongevallen"
       },
       {
+        "regel": "zin-twijfeltaal",
+        "ernst": "info",
+        "bron": "SW, Begrijpelijkheid > B1",
+        "boodschap": "Twijfeltaal: \"bijna\".",
+        "fragment": "Bent u in Cambodja en is uw visum (bijna) verlopen?.",
+        "kop": "Paspoort, visum, rijbewijs"
+      },
+      {
         "regel": "zin-max-woorden",
         "ernst": "let-op",
         "bron": "SW, Begrijpelijkheid > B1",
@@ -16286,7 +16318,7 @@
         "fragment": "Of gaat u reizen met de bus of motortaxi (‘motodop’)?"
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 10-09-2026 | Nog steeds geldig op: 16-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 16-12-2026 | Nog steeds geldig op: 16-12-2026"
   },
   {
     "bestand": "KIR.xml",
@@ -16759,30 +16791,31 @@
     "bestand": "LAO.xml",
     "iso": "LAO",
     "land": "Laos",
-    "woorden": 1958,
+    "woorden": 2043,
     "woordenlimiet": 2000,
     "kleurcodes": [
       "oranje",
       "geel"
     ],
-    "zinnen": 119,
-    "fout": 1,
+    "zinnen": 127,
+    "fout": 2,
     "letop": 19,
-    "info": 14,
+    "info": 16,
     "perErnst": {
-      "fout": 1,
+      "fout": 2,
       "let-op": 19,
-      "info": 14
+      "info": 16
     },
     "perRegel": {
+      "doc-woordenaantal": 1,
       "h4-niet-melden": 1,
       "nood-verwijzing-nood": 1,
       "nood-verwijzing-crisis": 1,
-      "woord-onbekend": 4,
+      "woord-onbekend": 6,
       "zin-lijdende-vorm": 4,
-      "zin-max-woorden": 13,
       "zin-frequentiewoord": 5,
-      "zin-twijfeltaal": 2,
+      "zin-max-woorden": 12,
+      "zin-twijfeltaal": 3,
       "aanhalingstekens": 3
     },
     "teBespreken": {
@@ -16791,6 +16824,18 @@
       ]
     },
     "bevindingen": [
+      {
+        "regel": "doc-woordenaantal",
+        "ernst": "fout",
+        "bron": "MX, tab Richtlijn woordenaantal",
+        "boodschap": "Het advies telt 2043 woorden. De richtlijn is minder dan 2000 bij meerdere kleurcodes.",
+        "detail": [
+          "Wetten en gebruiken (357 woorden)",
+          "Paspoort, visum, rijbewijs (342 woorden)",
+          "Criminaliteit (205 woorden)"
+        ],
+        "notitie": "De tool wijst de langste blokken aan maar schrapt niet zelf: wat weg kan is een inhoudelijke keuze."
+      },
       {
         "regel": "h4-niet-melden",
         "ernst": "fout",
@@ -16817,11 +16862,21 @@
       },
       {
         "regel": "woord-onbekend",
+        "ernst": "let-op",
+        "bron": "Tekstcontrole (SpellingSpeurneus)",
+        "boodschap": "\"overstay\" staat niet in de woordenlijst.",
+        "fragment": "U kunt een boete of gevangenisstraf krijgen als u geen geldig visum heeft (overstay).",
+        "kop": "Paspoort, visum, rijbewijs",
+        "herkomst": "aanvulling",
+        "notitie": "Klopt het woord wel? Klik dan op \"Woord is juist\"; het komt op de lijst met voorstellen voor regels/uitzonderingen.txt."
+      },
+      {
+        "regel": "woord-onbekend",
         "ernst": "info",
         "bron": "Tekstcontrole (SpellingSpeurneus)",
-        "boodschap": "\"Attapu\" staat niet in de woordenlijst. Waarschijnlijk een naam: controleer de schrijfwijze.",
-        "fragment": "Attapu",
-        "kop": "Landmijnen",
+        "boodschap": "\"Overstay\" staat niet in de woordenlijst. Waarschijnlijk een naam: controleer de schrijfwijze.",
+        "fragment": "Overstay",
+        "kop": "Paspoort, visum, rijbewijs",
         "herkomst": "aanvulling",
         "notitie": "Plaats- en andere namen staan niet in de woordenlijst. Klopt de naam? Klik dan op \"Woord is juist\"; hij komt op de lijst met voorstellen voor de woordenlijst."
       },
@@ -16829,8 +16884,8 @@
         "regel": "woord-onbekend",
         "ernst": "info",
         "bron": "Tekstcontrole (SpellingSpeurneus)",
-        "boodschap": "\"Xekong\" staat niet in de woordenlijst. Waarschijnlijk een naam: controleer de schrijfwijze.",
-        "fragment": "Xekong",
+        "boodschap": "\"Attapu\" staat niet in de woordenlijst. Waarschijnlijk een naam: controleer de schrijfwijze.",
+        "fragment": "Attapu",
         "kop": "Landmijnen",
         "herkomst": "aanvulling",
         "notitie": "Plaats- en andere namen staan niet in de woordenlijst. Klopt de naam? Klik dan op \"Woord is juist\"; hij komt op de lijst met voorstellen voor de woordenlijst."
@@ -16856,19 +16911,21 @@
         "notitie": "Plaats- en andere namen staan niet in de woordenlijst. Klopt de naam? Klik dan op \"Woord is juist\"; hij komt op de lijst met voorstellen voor de woordenlijst."
       },
       {
+        "regel": "woord-onbekend",
+        "ernst": "info",
+        "bron": "Tekstcontrole (SpellingSpeurneus)",
+        "boodschap": "\"Xekong\" staat niet in de woordenlijst. Waarschijnlijk een naam: controleer de schrijfwijze.",
+        "fragment": "Xekong",
+        "kop": "Landmijnen",
+        "herkomst": "aanvulling",
+        "notitie": "Plaats- en andere namen staan niet in de woordenlijst. Klopt de naam? Klik dan op \"Woord is juist\"; hij komt op de lijst met voorstellen voor de woordenlijst."
+      },
+      {
         "regel": "zin-lijdende-vorm",
         "ernst": "let-op",
         "bron": "SW, Begrijpelijkheid > B1",
         "boodschap": "Lijdende vorm: \"wordt … gebruikt\". Schrijf actief.",
         "fragment": "De grens van Laos met Myanmar wordt gebruikt door drugssmokkelaars en mensenhandelaars.",
-        "kop": "Regionale risico's"
-      },
-      {
-        "regel": "zin-max-woorden",
-        "ernst": "let-op",
-        "bron": "SW, Begrijpelijkheid > B1",
-        "boodschap": "Deze zin telt 23 woorden. Maximaal 15.",
-        "fragment": "Wees op uw hoede in Bokeo Province, vooral in de grensgebieden met Myanmar en Thailand, en rondom de Golden Triangle Special Economic Zone.",
         "kop": "Regionale risico's"
       },
       {
@@ -16993,6 +17050,14 @@
         "kop": "Landmijnen"
       },
       {
+        "regel": "zin-twijfeltaal",
+        "ernst": "info",
+        "bron": "SW, Begrijpelijkheid > B1",
+        "boodschap": "Twijfeltaal: \"bijna\".",
+        "fragment": "Bent u in Laos en is uw visum (bijna) verlopen?",
+        "kop": "Paspoort, visum, rijbewijs"
+      },
+      {
         "regel": "zin-max-woorden",
         "ernst": "let-op",
         "bron": "SW, Begrijpelijkheid > B1",
@@ -17070,7 +17135,7 @@
         "fragment": "Ook bieden personen die ‘samenwerken’ met de lokale politie soms drugs aan op straat en in bars, om toeristen in de val te lokken."
       }
     ],
-    "gewijzigd": "Laatst gewijzigd op: 09-09-2026 | Nog steeds geldig op: 16-12-2026"
+    "gewijzigd": "Laatst gewijzigd op: 16-12-2026 | Nog steeds geldig op: 16-12-2026"
   },
   {
     "bestand": "LBN.xml",

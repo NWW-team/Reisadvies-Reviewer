@@ -1,13 +1,13 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-12-14 over 226 reisadviezen.
+Gedraaid op 2026-12-16 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
 - **83** van de 226 adviezen hebben geen enkele harde fout.
 - **46** adviezen zitten boven de woordenlimiet.
 - Gemiddeld 1.0 eigen fouten per advies, los van wat uit de standaardtekst komt.
-- **112** van de 3211 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
+- **112** van de 3210 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
 
 ## Zit in de standaardtekst
 
@@ -27,14 +27,14 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
 | rood — fout | 272 | 143 |
-| geel/oranje — let op | 2244 | 225 |
+| geel/oranje — let op | 2243 | 225 |
 | grijs — ter overweging | 695 | 182 |
 
 ## Per regel
 
 | regel | adviezen | bevindingen |
 |---|---:|---:|
-| `zin-max-woorden` | 212 | 1196 |
+| `zin-max-woorden` | 212 | 1195 |
 | `zin-lijdende-vorm` | 158 | 402 |
 | `zin-frequentiewoord` | 144 | 411 |
 | `natuurgeweld-contact` | 119 | 119 |
@@ -115,7 +115,7 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 |---|---:|---:|
 | Thailand | 3269 | 2000 |
 | India | 3100 | 2000 |
-| Ecuador | 2840 | 2000 |
+| Ecuador | 2832 | 2000 |
 | Indonesië | 2789 | 2000 |
 | Mexico | 2606 | 2000 |
 | Tanzania | 2518 | 2000 |

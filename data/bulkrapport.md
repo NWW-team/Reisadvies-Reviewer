@@ -1,13 +1,13 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-12-16 over 226 reisadviezen.
+Gedraaid op 2026-12-17 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
 - **83** van de 226 adviezen hebben geen enkele harde fout.
 - **48** adviezen zitten boven de woordenlimiet.
 - Gemiddeld 1.0 eigen fouten per advies, los van wat uit de standaardtekst komt.
-- **116** van de 3216 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
+- **116** van de 3214 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
 
 ## Zit in de standaardtekst
 
@@ -27,18 +27,18 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
 | rood — fout | 272 | 143 |
-| geel/oranje — let op | 2245 | 225 |
-| grijs — ter overweging | 699 | 182 |
+| geel/oranje — let op | 2244 | 225 |
+| grijs — ter overweging | 698 | 182 |
 
 ## Per regel
 
 | regel | adviezen | bevindingen |
 |---|---:|---:|
 | `zin-max-woorden` | 212 | 1195 |
-| `zin-lijdende-vorm` | 158 | 402 |
+| `zin-lijdende-vorm` | 158 | 401 |
 | `zin-frequentiewoord` | 144 | 411 |
 | `natuurgeweld-contact` | 119 | 119 |
-| `zin-twijfeltaal` | 100 | 167 |
+| `zin-twijfeltaal` | 100 | 166 |
 | `h4-niet-melden` | 64 | 65 |
 | `aanhalingstekens` | 52 | 83 |
 | `doc-woordenaantal` | 48 | 48 |
@@ -116,7 +116,7 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | Thailand | 3269 | 2000 |
 | India | 3100 | 2000 |
 | Ecuador | 2832 | 2000 |
-| Indonesië | 2789 | 2000 |
+| Indonesië | 2808 | 2000 |
 | Mexico | 2606 | 2000 |
 | Tanzania | 2518 | 2000 |
 | Rusland | 2495 | 2000 |

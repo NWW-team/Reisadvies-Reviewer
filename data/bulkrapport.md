@@ -1,13 +1,13 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-12-17 over 226 reisadviezen.
+Gedraaid op 2026-12-18 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
 - **83** van de 226 adviezen hebben geen enkele harde fout.
 - **48** adviezen zitten boven de woordenlimiet.
 - Gemiddeld 1.0 eigen fouten per advies, los van wat uit de standaardtekst komt.
-- **116** van de 3214 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
+- **116** van de 3219 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
 
 ## Zit in de standaardtekst
 
@@ -16,7 +16,7 @@ de standaardtekst lost ze allemaal tegelijk op.
 
 | regel | in hoeveel adviezen | wat |
 |---|---:|---|
-| `natuurgeweld-contact` | 104 | De zin over contact met de lokale autoriteiten wijkt af van het sjabloon. |
+| `natuurgeweld-contact` | 103 | De zin over contact met de lokale autoriteiten wijkt af van het sjabloon. |
 | `h4-niet-melden` | 49 | "Foto’s maken" gaat over foto's maken, en dat hoort niet in een reisadvies. |
 
 ## Per soort bevinding
@@ -27,16 +27,16 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
 | rood — fout | 272 | 143 |
-| geel/oranje — let op | 2244 | 225 |
-| grijs — ter overweging | 698 | 182 |
+| geel/oranje — let op | 2246 | 225 |
+| grijs — ter overweging | 701 | 183 |
 
 ## Per regel
 
 | regel | adviezen | bevindingen |
 |---|---:|---:|
-| `zin-max-woorden` | 212 | 1195 |
+| `zin-max-woorden` | 212 | 1196 |
 | `zin-lijdende-vorm` | 158 | 401 |
-| `zin-frequentiewoord` | 144 | 411 |
+| `zin-frequentiewoord` | 145 | 414 |
 | `natuurgeweld-contact` | 119 | 119 |
 | `zin-twijfeltaal` | 100 | 166 |
 | `h4-niet-melden` | 64 | 65 |
@@ -49,7 +49,7 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `regionaal-gebiedenzin` | 32 | 32 |
 | `reisverzekering-vaste-tekst` | 31 | 31 |
 | `woord-onbekend` | 30 | 60 |
-| `paspoort-geldigheid` | 28 | 28 |
+| `paspoort-geldigheid` | 29 | 29 |
 | `kinderen-paspoort` | 27 | 27 |
 | `rubriek-vrij-te-hoog` | 27 | 27 |
 | `h3-niet-melden` | 23 | 23 |

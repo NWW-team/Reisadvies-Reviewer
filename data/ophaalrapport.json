@@ -1,79 +1,11 @@
 {
-  "uitgevoerd": "2026-12-19T11:10:47.143Z",
+  "uitgevoerd": "2026-12-20T11:18:43.842Z",
   "gevraagd": 227,
-  "gelukt": 209,
+  "gelukt": 226,
   "mislukt": [
     {
       "iso": "VAT",
       "reden": "404 op zowel ISO-code als locationKey"
-    },
-    {
-      "iso": "ZAF",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "TJK",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "THA",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "TZA",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "TKL",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "TTO",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "TUN",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "TCA",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "TUV",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "GBR",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "UZB",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "VEN",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "VUT",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "VGB",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "ZWE",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "BQ-SA",
-      "reden": "HTTP 429"
-    },
-    {
-      "iso": "RS-KM",
-      "reden": "HTTP 429"
     }
   ]
 }

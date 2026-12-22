@@ -1,13 +1,13 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-12-21 over 226 reisadviezen.
+Gedraaid op 2026-12-22 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
 - **83** van de 226 adviezen hebben geen enkele harde fout.
 - **48** adviezen zitten boven de woordenlimiet.
 - Gemiddeld 1.0 eigen fouten per advies, los van wat uit de standaardtekst komt.
-- **118** van de 3230 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
+- **118** van de 3229 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
 
 ## Zit in de standaardtekst
 
@@ -16,7 +16,7 @@ de standaardtekst lost ze allemaal tegelijk op.
 
 | regel | in hoeveel adviezen | wat |
 |---|---:|---|
-| `natuurgeweld-contact` | 102 | De zin over contact met de lokale autoriteiten wijkt af van het sjabloon. |
+| `natuurgeweld-contact` | 101 | De zin over contact met de lokale autoriteiten wijkt af van het sjabloon. |
 | `h4-niet-melden` | 49 | "Foto’s maken" gaat over foto's maken, en dat hoort niet in een reisadvies. |
 
 ## Per soort bevinding
@@ -27,7 +27,7 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
 | rood — fout | 272 | 143 |
-| geel/oranje — let op | 2255 | 225 |
+| geel/oranje — let op | 2254 | 225 |
 | grijs — ter overweging | 703 | 183 |
 
 ## Per regel
@@ -37,7 +37,7 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `zin-max-woorden` | 212 | 1202 |
 | `zin-lijdende-vorm` | 158 | 401 |
 | `zin-frequentiewoord` | 145 | 416 |
-| `natuurgeweld-contact` | 118 | 118 |
+| `natuurgeweld-contact` | 117 | 117 |
 | `zin-twijfeltaal` | 100 | 166 |
 | `h4-niet-melden` | 64 | 65 |
 | `aanhalingstekens` | 52 | 83 |

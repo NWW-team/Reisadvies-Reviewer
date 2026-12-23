@@ -1,13 +1,13 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-12-22 over 226 reisadviezen.
+Gedraaid op 2026-12-23 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
 - **83** van de 226 adviezen hebben geen enkele harde fout.
 - **48** adviezen zitten boven de woordenlimiet.
 - Gemiddeld 1.0 eigen fouten per advies, los van wat uit de standaardtekst komt.
-- **118** van de 3229 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
+- **123** van de 3219 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
 
 ## Zit in de standaardtekst
 
@@ -16,7 +16,7 @@ de standaardtekst lost ze allemaal tegelijk op.
 
 | regel | in hoeveel adviezen | wat |
 |---|---:|---|
-| `natuurgeweld-contact` | 101 | De zin over contact met de lokale autoriteiten wijkt af van het sjabloon. |
+| `natuurgeweld-contact` | 100 | De zin over contact met de lokale autoriteiten wijkt af van het sjabloon. |
 | `h4-niet-melden` | 49 | "Foto’s maken" gaat over foto's maken, en dat hoort niet in een reisadvies. |
 
 ## Per soort bevinding
@@ -26,36 +26,36 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
-| rood — fout | 272 | 143 |
-| geel/oranje — let op | 2254 | 225 |
-| grijs — ter overweging | 703 | 183 |
+| rood — fout | 271 | 143 |
+| geel/oranje — let op | 2246 | 225 |
+| grijs — ter overweging | 702 | 183 |
 
 ## Per regel
 
 | regel | adviezen | bevindingen |
 |---|---:|---:|
-| `zin-max-woorden` | 212 | 1202 |
+| `zin-max-woorden` | 212 | 1194 |
 | `zin-lijdende-vorm` | 158 | 401 |
-| `zin-frequentiewoord` | 145 | 416 |
-| `natuurgeweld-contact` | 117 | 117 |
-| `zin-twijfeltaal` | 100 | 166 |
+| `zin-frequentiewoord` | 145 | 414 |
+| `natuurgeweld-contact` | 116 | 116 |
+| `zin-twijfeltaal` | 100 | 167 |
 | `h4-niet-melden` | 64 | 65 |
 | `aanhalingstekens` | 52 | 83 |
 | `doc-woordenaantal` | 48 | 48 |
-| `link-tekstlengte` | 43 | 48 |
+| `link-tekstlengte` | 42 | 47 |
 | `h3-alleen-bij-uitzondering` | 42 | 42 |
-| `kleur-variant` | 41 | 46 |
+| `kleur-variant` | 40 | 45 |
 | `rubrieken-max` | 39 | 39 |
-| `regionaal-gebiedenzin` | 32 | 32 |
 | `reisverzekering-vaste-tekst` | 31 | 31 |
-| `woord-onbekend` | 31 | 62 |
+| `woord-onbekend` | 31 | 67 |
+| `regionaal-gebiedenzin` | 31 | 31 |
 | `paspoort-geldigheid` | 29 | 29 |
 | `kinderen-paspoort` | 27 | 27 |
 | `rubriek-vrij-te-hoog` | 27 | 27 |
 | `h3-niet-melden` | 23 | 23 |
 | `rubrieken-volgorde` | 22 | 22 |
 | `nood-contactcenter` | 20 | 20 |
-| `bagage-heen` | 19 | 19 |
+| `bagage-heen` | 18 | 18 |
 | `tekst-niet-melden` | 17 | 19 |
 | `kleur-vervolg-bullet-kort` | 16 | 16 |
 | `rijbewijs-anwb` | 13 | 13 |
@@ -82,10 +82,10 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `vragen-opeenvolgend` | 5 | 6 |
 | `kinderen-documenten` | 5 | 5 |
 | `link-verboden-partij` | 5 | 6 |
-| `schuine-streep` | 4 | 4 |
 | `kleur-aanduiding` | 4 | 4 |
 | `postplaats-schrijfwijze` | 3 | 3 |
 | `reisverzekering-oranje-rood` | 3 | 3 |
+| `schuine-streep` | 3 | 3 |
 | `criminaliteit-themapagina` | 3 | 3 |
 | `h2-vast` | 2 | 2 |
 | `kleur-formulering-verboden` | 2 | 2 |
@@ -114,9 +114,9 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | land | woorden | limiet |
 |---|---:|---:|
 | Thailand | 3269 | 2000 |
-| India | 3100 | 2000 |
+| India | 2920 | 2000 |
 | Ecuador | 2858 | 2000 |
-| Indonesië | 2808 | 2000 |
+| Indonesië | 2795 | 2000 |
 | Mexico | 2606 | 2000 |
 | Tanzania | 2518 | 2000 |
 | Rusland | 2495 | 2000 |

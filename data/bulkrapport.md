@@ -1,13 +1,13 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-12-23 over 226 reisadviezen.
+Gedraaid op 2026-12-24 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
-- **83** van de 226 adviezen hebben geen enkele harde fout.
-- **48** adviezen zitten boven de woordenlimiet.
-- Gemiddeld 1.0 eigen fouten per advies, los van wat uit de standaardtekst komt.
-- **123** van de 3219 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
+- **74** van de 226 adviezen hebben geen enkele harde fout.
+- **58** adviezen zitten boven de woordenlimiet.
+- Gemiddeld 1.1 eigen fouten per advies, los van wat uit de standaardtekst komt.
+- **297** van de 3412 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
 
 ## Zit in de standaardtekst
 
@@ -16,6 +16,7 @@ de standaardtekst lost ze allemaal tegelijk op.
 
 | regel | in hoeveel adviezen | wat |
 |---|---:|---|
+| `woord-onbekend` | 177 | "klimaatverschijnsel" staat niet in de woordenlijst. |
 | `natuurgeweld-contact` | 100 | De zin over contact met de lokale autoriteiten wijkt af van het sjabloon. |
 | `h4-niet-melden` | 49 | "Foto’s maken" gaat over foto's maken, en dat hoort niet in een reisadvies. |
 
@@ -26,28 +27,28 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
-| rood — fout | 271 | 143 |
-| geel/oranje — let op | 2246 | 225 |
+| rood — fout | 291 | 152 |
+| geel/oranje — let op | 2419 | 225 |
 | grijs — ter overweging | 702 | 183 |
 
 ## Per regel
 
 | regel | adviezen | bevindingen |
 |---|---:|---:|
-| `zin-max-woorden` | 212 | 1194 |
+| `zin-max-woorden` | 212 | 1193 |
+| `woord-onbekend` | 182 | 241 |
 | `zin-lijdende-vorm` | 158 | 401 |
 | `zin-frequentiewoord` | 145 | 414 |
 | `natuurgeweld-contact` | 116 | 116 |
 | `zin-twijfeltaal` | 100 | 167 |
 | `h4-niet-melden` | 64 | 65 |
+| `doc-woordenaantal` | 58 | 58 |
 | `aanhalingstekens` | 52 | 83 |
-| `doc-woordenaantal` | 48 | 48 |
 | `link-tekstlengte` | 42 | 47 |
 | `h3-alleen-bij-uitzondering` | 42 | 42 |
 | `kleur-variant` | 40 | 45 |
-| `rubrieken-max` | 39 | 39 |
+| `rubrieken-max` | 40 | 40 |
 | `reisverzekering-vaste-tekst` | 31 | 31 |
-| `woord-onbekend` | 31 | 67 |
 | `regionaal-gebiedenzin` | 31 | 31 |
 | `paspoort-geldigheid` | 29 | 29 |
 | `kinderen-paspoort` | 27 | 27 |
@@ -55,7 +56,8 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `h3-niet-melden` | 23 | 23 |
 | `rubrieken-volgorde` | 22 | 22 |
 | `nood-contactcenter` | 20 | 20 |
-| `bagage-heen` | 18 | 18 |
+| `h3-vaste-kop` | 20 | 20 |
+| `bagage-heen` | 17 | 17 |
 | `tekst-niet-melden` | 17 | 19 |
 | `kleur-vervolg-bullet-kort` | 16 | 16 |
 | `rijbewijs-anwb` | 13 | 13 |
@@ -63,7 +65,6 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `tekst-spatie-leesteken` | 10 | 11 |
 | `kort-een-actualiteit` | 10 | 11 |
 | `actueel-max-woorden` | 10 | 10 |
-| `h3-vaste-kop` | 10 | 10 |
 | `kort-actualiteit-verwijzing` | 9 | 9 |
 | `bagage-terug` | 7 | 7 |
 | `nood-lokale-hulpdiensten` | 7 | 7 |
@@ -113,21 +114,21 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 
 | land | woorden | limiet |
 |---|---:|---:|
-| Thailand | 3269 | 2000 |
-| India | 2920 | 2000 |
-| Ecuador | 2858 | 2000 |
-| Indonesië | 2795 | 2000 |
-| Mexico | 2606 | 2000 |
-| Tanzania | 2518 | 2000 |
+| Thailand | 3340 | 2000 |
+| India | 2939 | 2000 |
+| Ecuador | 2929 | 2000 |
+| Indonesië | 2816 | 2000 |
+| Mexico | 2677 | 2000 |
+| Tanzania | 2589 | 2000 |
+| Filipijnen | 2507 | 2000 |
 | Rusland | 2495 | 2000 |
-| Filipijnen | 2436 | 2000 |
-| Turkije | 2416 | 2000 |
-| Peru | 2397 | 2000 |
-| Colombia | 2391 | 2000 |
-| Venezuela | 2332 | 2000 |
-| Egypte | 2326 | 2000 |
-| China | 2314 | 1500 |
-| Irak | 2283 | 2000 |
+| Turkije | 2487 | 2000 |
+| Peru | 2468 | 2000 |
+| Colombia | 2462 | 2000 |
+| Venezuela | 2403 | 2000 |
+| Egypte | 2397 | 2000 |
+| China | 2385 | 1500 |
+| Irak | 2354 | 2000 |
 
 ---
 

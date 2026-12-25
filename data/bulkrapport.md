@@ -1,13 +1,13 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-12-24 over 226 reisadviezen.
+Gedraaid op 2026-12-25 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
 - **74** van de 226 adviezen hebben geen enkele harde fout.
 - **58** adviezen zitten boven de woordenlimiet.
 - Gemiddeld 1.1 eigen fouten per advies, los van wat uit de standaardtekst komt.
-- **297** van de 3412 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
+- **300** van de 3420 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
 
 ## Zit in de standaardtekst
 
@@ -27,20 +27,20 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
-| rood — fout | 291 | 152 |
-| geel/oranje — let op | 2419 | 225 |
-| grijs — ter overweging | 702 | 183 |
+| rood — fout | 292 | 152 |
+| geel/oranje — let op | 2422 | 225 |
+| grijs — ter overweging | 706 | 183 |
 
 ## Per regel
 
 | regel | adviezen | bevindingen |
 |---|---:|---:|
-| `zin-max-woorden` | 212 | 1193 |
-| `woord-onbekend` | 182 | 241 |
-| `zin-lijdende-vorm` | 158 | 401 |
+| `zin-max-woorden` | 212 | 1195 |
+| `woord-onbekend` | 182 | 243 |
+| `zin-lijdende-vorm` | 158 | 402 |
 | `zin-frequentiewoord` | 145 | 414 |
 | `natuurgeweld-contact` | 116 | 116 |
-| `zin-twijfeltaal` | 100 | 167 |
+| `zin-twijfeltaal` | 100 | 168 |
 | `h4-niet-melden` | 64 | 65 |
 | `doc-woordenaantal` | 58 | 58 |
 | `aanhalingstekens` | 52 | 83 |
@@ -61,9 +61,9 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `tekst-niet-melden` | 17 | 19 |
 | `kleur-vervolg-bullet-kort` | 16 | 16 |
 | `rijbewijs-anwb` | 13 | 13 |
+| `kort-een-actualiteit` | 11 | 12 |
 | `h4-kop-variant` | 10 | 11 |
 | `tekst-spatie-leesteken` | 10 | 11 |
-| `kort-een-actualiteit` | 10 | 11 |
 | `actueel-max-woorden` | 10 | 10 |
 | `kort-actualiteit-verwijzing` | 9 | 9 |
 | `bagage-terug` | 7 | 7 |
@@ -76,10 +76,10 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `intro-vaste-tekst` | 6 | 6 |
 | `nederlands-verbuiging` | 6 | 6 |
 | `tekst-onzichtbaar-teken` | 6 | 6 |
+| `tekst-plakfout` | 6 | 6 |
 | `link-plakt-aan-woord` | 5 | 5 |
 | `eenheden-voluit` | 5 | 5 |
 | `titel-leestekens` | 5 | 5 |
-| `tekst-plakfout` | 5 | 5 |
 | `vragen-opeenvolgend` | 5 | 6 |
 | `kinderen-documenten` | 5 | 5 |
 | `link-verboden-partij` | 5 | 6 |

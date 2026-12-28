@@ -1,13 +1,13 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-12-27 over 226 reisadviezen.
+Gedraaid op 2026-12-28 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
 - **74** van de 226 adviezen hebben geen enkele harde fout.
 - **58** adviezen zitten boven de woordenlimiet.
 - Gemiddeld 1.1 eigen fouten per advies, los van wat uit de standaardtekst komt.
-- **300** van de 3420 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
+- **299** van de 3416 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
 
 ## Zit in de standaardtekst
 
@@ -27,20 +27,20 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
-| rood — fout | 292 | 152 |
-| geel/oranje — let op | 2422 | 225 |
+| rood — fout | 290 | 152 |
+| geel/oranje — let op | 2420 | 225 |
 | grijs — ter overweging | 706 | 183 |
 
 ## Per regel
 
 | regel | adviezen | bevindingen |
 |---|---:|---:|
-| `zin-max-woorden` | 212 | 1195 |
+| `zin-max-woorden` | 211 | 1192 |
 | `woord-onbekend` | 182 | 243 |
 | `zin-lijdende-vorm` | 158 | 402 |
-| `zin-frequentiewoord` | 145 | 414 |
+| `zin-frequentiewoord` | 145 | 413 |
 | `natuurgeweld-contact` | 116 | 116 |
-| `zin-twijfeltaal` | 100 | 168 |
+| `zin-twijfeltaal` | 100 | 169 |
 | `h4-niet-melden` | 64 | 65 |
 | `doc-woordenaantal` | 58 | 58 |
 | `aanhalingstekens` | 52 | 83 |
@@ -61,25 +61,25 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `tekst-niet-melden` | 17 | 19 |
 | `kleur-vervolg-bullet-kort` | 16 | 16 |
 | `rijbewijs-anwb` | 13 | 13 |
-| `kort-een-actualiteit` | 11 | 12 |
 | `h4-kop-variant` | 10 | 11 |
 | `tekst-spatie-leesteken` | 10 | 11 |
+| `kort-een-actualiteit` | 10 | 11 |
 | `actueel-max-woorden` | 10 | 10 |
 | `kort-actualiteit-verwijzing` | 9 | 9 |
 | `bagage-terug` | 7 | 7 |
 | `nood-lokale-hulpdiensten` | 7 | 7 |
 | `h4-natuurrisico` | 7 | 7 |
+| `intro-vaste-tekst` | 7 | 7 |
 | `nood-verwijzing-nood` | 7 | 7 |
 | `nood-verwijzing-crisis` | 7 | 7 |
 | `medicijnen-voldoende` | 7 | 7 |
 | `opmaak-vet-onderstreept` | 6 | 6 |
-| `intro-vaste-tekst` | 6 | 6 |
 | `nederlands-verbuiging` | 6 | 6 |
 | `tekst-onzichtbaar-teken` | 6 | 6 |
-| `tekst-plakfout` | 6 | 6 |
 | `link-plakt-aan-woord` | 5 | 5 |
 | `eenheden-voluit` | 5 | 5 |
 | `titel-leestekens` | 5 | 5 |
+| `tekst-plakfout` | 5 | 5 |
 | `vragen-opeenvolgend` | 5 | 6 |
 | `kinderen-documenten` | 5 | 5 |
 | `link-verboden-partij` | 5 | 6 |
@@ -90,7 +90,7 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `criminaliteit-themapagina` | 3 | 3 |
 | `h2-vast` | 2 | 2 |
 | `kleur-formulering-verboden` | 2 | 2 |
-| `kleur-vaste-tekst` | 2 | 2 |
+| `rood-herhaling-voorbereiding` | 2 | 2 |
 | `regionaal-kleur-tekst` | 2 | 3 |
 | `alinea-max-woorden` | 2 | 4 |
 | `getallen-cijfers` | 2 | 2 |
@@ -104,10 +104,10 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `kort-max-bullets` | 1 | 1 |
 | `tekst-dubbel-woord` | 1 | 1 |
 | `percentage-notatie` | 1 | 1 |
+| `kleur-vaste-tekst` | 1 | 1 |
 | `vaste-tekst-land-leeg` | 1 | 1 |
 | `kort-actualiteit-eerste` | 1 | 1 |
 | `kort-verwijzing-hoogste-kleur` | 1 | 1 |
-| `rood-herhaling-voorbereiding` | 1 | 1 |
 | `tijd-notatie` | 1 | 1 |
 
 ## Langste adviezen

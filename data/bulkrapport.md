@@ -1,13 +1,13 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-12-28 over 226 reisadviezen.
+Gedraaid op 2026-12-29 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
 - **74** van de 226 adviezen hebben geen enkele harde fout.
 - **58** adviezen zitten boven de woordenlimiet.
 - Gemiddeld 1.1 eigen fouten per advies, los van wat uit de standaardtekst komt.
-- **299** van de 3416 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
+- **299** van de 3415 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
 
 ## Zit in de standaardtekst
 
@@ -28,14 +28,14 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
 | rood — fout | 290 | 152 |
-| geel/oranje — let op | 2420 | 225 |
+| geel/oranje — let op | 2419 | 225 |
 | grijs — ter overweging | 706 | 183 |
 
 ## Per regel
 
 | regel | adviezen | bevindingen |
 |---|---:|---:|
-| `zin-max-woorden` | 211 | 1192 |
+| `zin-max-woorden` | 211 | 1193 |
 | `woord-onbekend` | 182 | 243 |
 | `zin-lijdende-vorm` | 158 | 402 |
 | `zin-frequentiewoord` | 145 | 413 |
@@ -69,11 +69,11 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `bagage-terug` | 7 | 7 |
 | `nood-lokale-hulpdiensten` | 7 | 7 |
 | `h4-natuurrisico` | 7 | 7 |
-| `intro-vaste-tekst` | 7 | 7 |
 | `nood-verwijzing-nood` | 7 | 7 |
 | `nood-verwijzing-crisis` | 7 | 7 |
 | `medicijnen-voldoende` | 7 | 7 |
 | `opmaak-vet-onderstreept` | 6 | 6 |
+| `intro-vaste-tekst` | 6 | 6 |
 | `nederlands-verbuiging` | 6 | 6 |
 | `tekst-onzichtbaar-teken` | 6 | 6 |
 | `link-plakt-aan-woord` | 5 | 5 |
@@ -90,7 +90,6 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `criminaliteit-themapagina` | 3 | 3 |
 | `h2-vast` | 2 | 2 |
 | `kleur-formulering-verboden` | 2 | 2 |
-| `rood-herhaling-voorbereiding` | 2 | 2 |
 | `regionaal-kleur-tekst` | 2 | 3 |
 | `alinea-max-woorden` | 2 | 4 |
 | `getallen-cijfers` | 2 | 2 |
@@ -108,6 +107,7 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `vaste-tekst-land-leeg` | 1 | 1 |
 | `kort-actualiteit-eerste` | 1 | 1 |
 | `kort-verwijzing-hoogste-kleur` | 1 | 1 |
+| `rood-herhaling-voorbereiding` | 1 | 1 |
 | `tijd-notatie` | 1 | 1 |
 
 ## Langste adviezen

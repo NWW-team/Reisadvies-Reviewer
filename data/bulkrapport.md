@@ -1,13 +1,13 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-12-30 over 226 reisadviezen.
+Gedraaid op 2026-12-31 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
 - **74** van de 226 adviezen hebben geen enkele harde fout.
 - **58** adviezen zitten boven de woordenlimiet.
 - Gemiddeld 1.1 eigen fouten per advies, los van wat uit de standaardtekst komt.
-- **301** van de 3417 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
+- **302** van de 3417 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
 
 ## Zit in de standaardtekst
 
@@ -27,20 +27,20 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
-| rood — fout | 290 | 152 |
-| geel/oranje — let op | 2419 | 225 |
-| grijs — ter overweging | 708 | 183 |
+| rood — fout | 289 | 152 |
+| geel/oranje — let op | 2421 | 225 |
+| grijs — ter overweging | 707 | 183 |
 
 ## Per regel
 
 | regel | adviezen | bevindingen |
 |---|---:|---:|
-| `zin-max-woorden` | 211 | 1194 |
-| `woord-onbekend` | 182 | 245 |
-| `zin-lijdende-vorm` | 158 | 401 |
+| `zin-max-woorden` | 211 | 1195 |
+| `woord-onbekend` | 182 | 247 |
+| `zin-lijdende-vorm` | 158 | 400 |
 | `zin-frequentiewoord` | 145 | 414 |
 | `natuurgeweld-contact` | 116 | 116 |
-| `zin-twijfeltaal` | 100 | 168 |
+| `zin-twijfeltaal` | 100 | 167 |
 | `h4-niet-melden` | 64 | 65 |
 | `doc-woordenaantal` | 58 | 58 |
 | `aanhalingstekens` | 52 | 83 |
@@ -49,7 +49,7 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `kleur-variant` | 40 | 45 |
 | `rubrieken-max` | 40 | 40 |
 | `reisverzekering-vaste-tekst` | 31 | 31 |
-| `regionaal-gebiedenzin` | 31 | 31 |
+| `regionaal-gebiedenzin` | 30 | 30 |
 | `paspoort-geldigheid` | 29 | 29 |
 | `kinderen-paspoort` | 27 | 27 |
 | `rubriek-vrij-te-hoog` | 27 | 27 |
@@ -76,13 +76,13 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `intro-vaste-tekst` | 6 | 6 |
 | `nederlands-verbuiging` | 6 | 6 |
 | `tekst-onzichtbaar-teken` | 6 | 6 |
-| `link-plakt-aan-woord` | 5 | 5 |
 | `eenheden-voluit` | 5 | 5 |
 | `titel-leestekens` | 5 | 5 |
 | `tekst-plakfout` | 5 | 5 |
 | `vragen-opeenvolgend` | 5 | 6 |
 | `kinderen-documenten` | 5 | 5 |
 | `link-verboden-partij` | 5 | 6 |
+| `link-plakt-aan-woord` | 4 | 4 |
 | `kleur-aanduiding` | 4 | 4 |
 | `postplaats-schrijfwijze` | 3 | 3 |
 | `reisverzekering-oranje-rood` | 3 | 3 |
@@ -105,6 +105,7 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | `percentage-notatie` | 1 | 1 |
 | `kleur-vaste-tekst` | 1 | 1 |
 | `vaste-tekst-land-leeg` | 1 | 1 |
+| `afkortingen-uitschrijven` | 1 | 1 |
 | `kort-actualiteit-eerste` | 1 | 1 |
 | `kort-verwijzing-hoogste-kleur` | 1 | 1 |
 | `rood-herhaling-voorbereiding` | 1 | 1 |
@@ -124,11 +125,11 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | Rusland | 2495 | 2000 |
 | Turkije | 2487 | 2000 |
 | Peru | 2468 | 2000 |
-| Colombia | 2462 | 2000 |
+| Colombia | 2456 | 2000 |
 | Venezuela | 2403 | 2000 |
 | Egypte | 2397 | 2000 |
 | China | 2385 | 1500 |
-| Irak | 2354 | 2000 |
+| Irak | 2372 | 2000 |
 
 ---
 

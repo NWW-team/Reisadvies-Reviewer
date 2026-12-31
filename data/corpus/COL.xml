@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?><document><id>COL</id><type>reisadvies</type><canonical>https://www.nederlandwereldwijd.nl/reisadvies/colombia</canonical><dataurl>https://opendata.nederlandwereldwijd.nl/v2/sources/nederlandwereldwijd/infotypes/countries/col/traveladvice</dataurl><title><![CDATA[Reisadvies Colombia | Ministerie van Buitenlandse Zaken]]></title><introduction><![CDATA[<h2>In het kort</h2>
 
 
+
+
 <ul>
 	<li>De kleurcode van het reisadvies is rood voor verschillende gebieden in het westen, oosten en zuiden van Colombia. Wat uw situatie ook is: reis niet hierheen. Het is er te gevaarlijk. Lees meer onder Regionale risico’s.</li>
 	<li>Kleurcode oranje geldt voor verschillende gebieden die grenzen aan de regio’s met kleurcode rood en gebieden in het oosten en zuidoosten van Colombia. Reis alleen hierheen als het noodzakelijk is.</li>
@@ -8,94 +10,92 @@
 </ul><div class="notification attention">E-mail ontvangen als het reisadvies
   wijzigt en bij (dreigende) crisis? <a
     href="https://informatieservice.nederlandwereldwijd.nl">Meld u aan
-    voor de Informatieservice</a></div>]]></introduction><location>Colombia</location><locationkey>colombia</locationkey><isocode>COL</isocode><modificationdate>Laatst gewijzigd op: 10-12-2026 | Nog steeds geldig op: 30-12-2026</modificationdate><modifications>Reist u naar Colombia? Lees welke veiligheidsrisico’s er zijn, wat u kunt doen in geval van nood, en hoe u zich voorbereidt op uw reis.</modifications><content><category><name>Welke veiligheidsrisico's zijn er in Colombia?</name><contentblock><paragraphtitle>Regionale risico's</paragraphtitle><paragraph><![CDATA[<h4>Rood: niet reizen</h4>
+    voor de Informatieservice</a></div>]]></introduction><location>Colombia</location><locationkey>colombia</locationkey><isocode>COL</isocode><modificationdate>Laatst gewijzigd op: 10-12-2026 | Nog steeds geldig op: 31-12-2026</modificationdate><modifications>Reist u naar Colombia? Lees welke veiligheidsrisico’s er zijn, wat u kunt doen in geval van nood, en hoe u zich voorbereidt op uw reis.</modifications><content><category><name>Welke veiligheidsrisico's zijn er in Colombia?</name><contentblock><paragraphtitle>Regionale risico's</paragraphtitle><paragraph><![CDATA[<h4>Rood: niet reizen</h4>
 
-      <div class="notification attention">Wat uw situatie ook is: reis
-  niet   naar gebieden met kleurcode rood. Het is er te gevaarlijk. De
-  Nederlandse ambassade kan u niet helpen als u in de problemen komt.</div>
 
-      <p>Voor de volgende gebieden geldt kleurcode rood:</p>
+<div class="notification attention">Wat uw situatie ook is: reis niet naar gebieden met kleurcode rood. Het is er te gevaarlijk. De Nederlandse ambassade kan u niet helpen als u in de problemen komt.</div>
 
-      <ul>  <li>Het departement Arauca.</li>  <li>Het noordoosten van
-    het     departement Norte de Santander. Behalve de stad Cúcuta
-    (kleurcode   oranje).</li>  <li>Het departement Guainía. Behalve de
-    stad Inírida     (kleurcode geel).</li>  <li>Het gebied binnen 50
-    kilometer van de     grens met Ecuador en Panama. Behalve de
-    grensovergang bij de stad     Ipiales (kleurcode geel) tussen
-    Colombia en Ecuador.</li>  <li>Het     departement Chocó. Behalve de
-    dorpen Bahía Solano en Nuquí en het     nationaal park Ensenada de
-  Utría.</li>  <li>Het departement Valle     del Cauca. Behalve de stad
-    Cali (kleurcode geel).</li>  <li>Het     departement Cauca. Behalve
-    de stad Popayán (kleurcode geel) en de     weg RN25 tussen Cali en
-    Ipiales (kleurcode oranje).</li>  <li>Het     westen en zuiden van
-    het departement Nariño.</li>  <li>Het westen en     zuiden van het
-    departement Putumayo.</li>  <li>Het departement     Caquetá. Behalve
-    de stad Florencia (kleurcode geel).</li>  <li>Het     zuiden van het
-    departement Meta. Behalve de stad Caño Cristales     (kleurcode
-  geel).</li>  <li>Het noorden van Guaviare (kaart wordt zo     snel
-    mogelijk aangepast). Behalve de stad San Jose de Guaviare
-    (kleurcode geel).</li> </ul>
 
-      <p>In deze gebieden zijn gewapende groepen en drugs- en
-  smokkelbendes   actief. Er vinden ontvoeringen plaats en er kunnen
-  landmijnen liggen.   Ook is er risico op aanslagen. De Colombiaanse
-  autoriteiten kunnen de   controle over deze gebieden niet garanderen.</p>
+<p>Voor de volgende gebieden geldt kleurcode rood:</p>
 
-      <h4>Oranje: alleen noodzakelijke reizen</h4>
 
-      <div class="notification attention">Reis alleen naar gebieden met
-  kleurcode oranje als dit noodzakelijk is. Bijvoorbeeld voor de
-  uitvaart van een familielid. Of als u er dringend heen moet voor uw
-  werk. Het is niet veilig er op vakantie te gaan. De Nederlandse
-  ambassade kan u minder goed helpen als u in de problemen komt.</div>
+<ul>
+	<li>Het departement Arauca.</li>
+	<li>Het noordoosten van het departement Norte de Santander. Behalve de stad Cúcuta (kleurcode oranje).</li>
+	<li>Het departement Guainía. Behalve de stad Inírida (kleurcode geel).</li>
+	<li>Het gebied binnen 50 kilometer van de grens met Ecuador en Panama. Behalve de grensovergang bij de stad Ipiales (kleurcode geel) tussen Colombia en Ecuador.</li>
+	<li>Het departement Chocó. Behalve de dorpen Bahía Solano en Nuquí en het nationaal park Ensenada de Utría.</li>
+	<li>Het departement Valle del Cauca. Behalve de stad Cali (kleurcode geel).</li>
+	<li>Het departement Cauca. Behalve de stad Popayán (kleurcode geel) en de weg RN25 tussen Cali en Ipiales (kleurcode oranje).</li>
+	<li>Het westen en zuiden van het departement Nariño.</li>
+	<li>Het westen en zuiden van het departement Putumayo.</li>
+	<li>Het departement Caquetá. Behalve de stad Florencia (kleurcode geel).</li>
+	<li>Het zuiden van het departement Meta. Behalve de stad Caño Cristales (kleurcode geel).</li>
+	<li>Het noorden van Guaviare. Behalve de stad San Jose de Guaviare (kleurcode geel).</li>
+</ul>
 
-      <p>Voor de volgende gebieden geldt kleurcode oranje:</p>
 
-      <ul>  <li>Het noorden van het departement Antioquia en het zuiden
-    van     de departementen Córdoba, Bolívar en Cesar.</li>  <li>Het
-    noorden     van het departement Santander en het zuiden van het
-    departement     Norte de Santander.</li>  <li>Het noordoosten van de
-    departementen     Boyacá en Casanare.</li>  <li>Het departement
-  Vichada</li>  <li>Het     middengedeelte van het departement Meta.
-    Behalve de stad Serranía de     la Macarena (kleurcode geel).</li>
-    <li>Het zuidelijk deel van het     departement Guaviare.</li>
-    <li>De departementen Vaupés en Amazonas.     Behalve de steden
-    Leticia en Puerto Nariño (kleurcode geel).</li>     <li>Het oosten
-    van het departement Putumayo.</li>  <li>Het oosten     van het
-    departement Nariño. Behalve de steden Pasto en Ipiales
-    (kleurcode geel).</li>  <li>De Pan-Amerikaanse snelweg tussen
-    Ipiales, Popayán en Cali (RN25).</li> </ul>
+<p>In deze gebieden zijn gewapende groepen en drugs- en smokkelbendes actief. Er vinden ontvoeringen plaats en er kunnen landmijnen liggen. Ook is er risico op aanslagen. De Colombiaanse autoriteiten kunnen de controle over deze gebieden niet garanderen.</p>
 
-      <p>In deze gebieden zijn gewapende groepen en drugsbendes actief.
-  Lokale autoriteiten hebben weinig tot geen gezag. Ook kunnen hier
-  landmijnen liggen. Er zijn regelmatig berovingen. Op de
-  Pan-Amerikaanse snelweg (RN25) in het zuidwesten van Colombia
-  versperren bendes de weg om mensen te beroven.</p>
 
-      <p>Maakt u een noodzakelijke reis in een gebied met kleurcode
-  oranje?   Reis alleen overdag en laat contactpersonen weten wat uw
-  reisplanning is.</p>
+<h4>Oranje: alleen noodzakelijke reizen</h4>
 
-      <h4>Geel: let op, er zijn risico's</h4>
 
-      <div class="notification attention">U kunt reizen naar gebieden
-  met   kleurcode geel. Maar let op: er zijn bijzondere veiligheidsrisico's.</div>
+<div class="notification attention">Reis alleen naar gebieden met kleurcode oranje als dit noodzakelijk is. Bijvoorbeeld voor de uitvaart van een familielid. Of als u er dringend heen moet voor uw werk. Het is niet veilig er op vakantie te gaan. De Nederlandse ambassade kan u minder goed helpen als u in de problemen komt.</div>
 
-      <p>De kleurcode van het reisadvies voor de rest van Colombia is
-  geel.   Lees verder in het reisadvies met welke risico’s u te maken
-  kunt krijgen.</p>]]></paragraph></contentblock><contentblock><paragraphtitle>Criminaliteit</paragraphtitle><paragraph><![CDATA[<h4>Drugsgeweld</h4>
+
+<p>Voor de volgende gebieden geldt kleurcode oranje:</p>
+
+
+<ul>
+	<li>Het noorden van het departement Antioquia en het zuiden van de departementen Córdoba, Bolívar en Cesar.</li>
+	<li>Het noorden van het departement Santander en het zuiden van het departement Norte de Santander.</li>
+	<li>Het noordoosten van de departementen Boyacá en Casanare.</li>
+	<li>Het departement Vichada</li>
+	<li>Het middengedeelte van het departement Meta. Behalve de stad Serranía de la Macarena (kleurcode geel).</li>
+	<li>Het zuidelijk deel van het departement Guaviare.</li>
+	<li>De departementen Vaupés en Amazonas. Behalve de steden Leticia en Puerto Nariño (kleurcode geel).</li>
+	<li>Het oosten van het departement Putumayo.</li>
+	<li>Het oosten van het departement Nariño. Behalve de steden Pasto en Ipiales (kleurcode geel).</li>
+	<li>De Pan-Amerikaanse snelweg tussen Ipiales, Popayán en Cali (RN25).</li>
+</ul>
+
+
+<p>In deze gebieden zijn gewapende groepen en drugsbendes actief. Lokale autoriteiten hebben weinig tot geen gezag. Ook kunnen hier landmijnen liggen. Er zijn regelmatig berovingen. Op de Pan-Amerikaanse snelweg (RN25) in het zuidwesten van Colombia versperren bendes de weg om mensen te beroven.</p>
+
+
+<p>Maakt u een noodzakelijke reis in een gebied met kleurcode oranje? Reis alleen overdag en laat contactpersonen weten wat uw reisplanning is.</p>
+
+
+<h4>Geel: let op, er zijn risico's</h4>
+
+
+<div class="notification attention">U kunt reizen naar gebieden met kleurcode geel. Maar let op: er zijn bijzondere veiligheidsrisico's.</div>
+
+
+<p>De kleurcode van het reisadvies voor de rest van Colombia is geel. Lees verder in het reisadvies met welke risico’s u te maken kunt krijgen.</p>]]></paragraph></contentblock><contentblock><paragraphtitle>Criminaliteit</paragraphtitle><paragraph><![CDATA[<h4>Drugsgeweld</h4>
+
+
 
 
 <p>In Colombia zijn gewapende drugsbendes actief. Ze plegen soms aanslagen of ze sluiten wegen af. Toeristen zijn meestal geen doelwit, maar kunnen wel slachtoffer worden van een aanslag. Wees waakzaam op drukke plaatsen. Volg altijd de aanwijzingen van de lokale autoriteiten.</p>
 
 
+
+
 <h4>Criminaliteit in de steden</h4>
+
+
 
 
 <p>In Colombia komt veel zware criminaliteit voor. Vooral in de hoofdstad Bogotá en steden zoals Medellín, Barranquilla, Santa Marta, Cali en Cartagena. Vaak worden mensen beroofd door criminelen die langsrijden op een motor. Hier zitten vaak bendes achter. Meestal zijn rijke mensen en toeristen het doelwit. Let ook op zakkenrollers.</p>
 
 
+
+
 <p>Bereid u goed voor:</p>
+
+
 
 
 <ul>
@@ -111,13 +111,21 @@
 </ul>
 
 
+
+
 <h4>Drogeren</h4>
+
+
 
 
 <p>Buitenlanders worden in Colombia soms gedrogeerd en daarna beroofd. Vaak gebeurt dit met scopolamine of een mix van kalmeringsmiddelen en pijnmedicatie. Deze drugs wordt onopgemerkt in eten of drinken gedaan of bij scopolamine in het gezicht geblazen.</p>
 
 
+
+
 <p>Wees waakzaam en neem de volgende voorzorgsmaatregelen:</p>
+
+
 
 
 <ul>
@@ -127,7 +135,13 @@
 </ul>
 
 
+
+
 <h4>Voorkom dat u slachtoffer wordt van criminaliteit</h4>
+
+
+
+
 
 
 
@@ -136,17 +150,25 @@
   met kleurcode rood of oranje. Vermijd deze gebieden. U kunt vaak niet
   zien of er landmijnen liggen.</p>
 
+
+
                                           <p>Door regenbuien kunnen
   landverschuivingen   ontstaan   waardoor   landmijnen van plaats
   veranderen. Borden of   andere   markeringen kunnen   ontbreken. Blijf
   in deze gebieden op de hoofdwegen.</p>]]></paragraph></contentblock><contentblock><paragraphtitle>Wetten en gebruiken</paragraphtitle><paragraph><![CDATA[<h4>Drugs</h4>
+
+
 
      <p>U mag in Colombia geen drugs gebruiken, bezitten of verkopen.
   Dit   geldt ook voor softdrugs. In Colombia zijn straffen veel
   zwaarder dan   in Nederland. De omstandigheden in de Colombiaanse
   gevangenissen zijn slecht.</p>
 
+
+
      <h4>Seks met minderjarigen</h4>
+
+
 
      <p>U mag in Colombia geen seks hebben met iemand jonger dan 18
   jaar.   Ook niet als de minderjarige zegt dit te willen. U bent dan
@@ -154,7 +176,13 @@
   is moeilijk   om iemands leeftijd te schatten. U kunt om een
   identiteitsbewijs   vragen. Maar let op: dit kan vervalst zijn.</p>
 
+
+
      <h4>Lhbtiq+</h4>
+
+
+
+
 
 
      <p>Bent u een lhbtiq+ persoon? En wilt u naar Colombia reizen? U
@@ -164,7 +192,11 @@
   pagina <a href="https://www.nederlandwereldwijd.nl/reisadvies/lhbtiq">Kan ik
     veilig reizen als lhbtiq+ persoon?</a> om risico’s te verkleinen.</p>
 
+
+
      <h4>Ayahuasca-ceremonies</h4>
+
+
 
      <p>In Colombia worden spirituele ayahuasca-ceremonies aangeboden.
   Het   gebruik van ayahuasca kan ernstige gevolgen hebben. Er zijn
@@ -172,7 +204,13 @@
   afgelegen gebieden   waar geen medische hulp aanwezig is. Vermijd
   deelname aan deze ceremonies.</p>
 
+
+
      <h4>Drones</h4>
+
+
+
+
 
 
      <p>In Colombia gelden strenge regels voor het gebruik van drones. U
@@ -182,14 +220,24 @@
 
 
 
+
+
+
+
 <p>In Colombia liggen veel actieve vulkanen. Deze kunnen onverwachts uitbarsten. Lees informatie over vulkanen op de <a
     href="https://www.sgc.gov.co/">website van de Colombiaanse Geologische Diensten</a> en de <a href="https://portal.gestiondelriesgo.gov.co/">Nationale eenheid voor Ramp- en Risicobestrijding</a> (informatie in het Spaans).</p>
+
+
 
 
 <p>Voor de vulkaan Puracé in het departement Cauca geldt een verhoogd dreigingsniveau. Er kunnen schadelijke aswolken, gassen en kleine aardbevingen voorkomen. Het is gevaarlijk om deze vulkaan en de dorpen eromheen te bezoeken.</p>
 
 
+
+
 <p>Reist u in de buurt van een actieve vulkaan? Mogelijk moet u het gebied verlaten, of een andere reisroute nemen. Vliegvelden kunnen tijdelijk sluiten en vluchten kunnen worden geannuleerd. Bereid u hierop voor:</p>
+
+
 
 
 <ul>
@@ -199,16 +247,26 @@
 </ul>
 
 
+
+
 <h4>Overstromingen en aardverschuivingen</h4>
+
+
 
 
 <p>In Colombia is het regenseizoen van maart tot juni en van september tot november. Er kunnen dan overstromingen en aardverschuivingen voorkomen, vooral op het platteland. Hierdoor kunnen (hoofd)wegen plotseling niet toegankelijk zijn. Houd hier rekening mee en volg de aanwijzingen van de lokale autoriteiten.</p>
 
 
+
+
 <h4>Orkanen</h4>
 
 
+
+
 <p>In Colombia komen tropische stormen (orkanen) voor aan de Caribische kust en bij de eilanden San Andrés, Providencia en Santa Catalina. Vooral tussen mei en november. Deze stormen kunnen veel schade aanrichten. Lees actuele informatie over de weersomstandigheden in Colombia op de volgende websites (informatie in het Engels):</p>
+
+
 
 
 <ul>
@@ -228,23 +286,39 @@
  </p>]]></paragraph></contentblock><contentblock><paragraphtitle>Demonstraties</paragraphtitle><paragraph><![CDATA[<p>In Colombia kunnen demonstraties leiden tot geweld. Ook is in
   Colombia een risico op onrust en aanslagen.</p>
 
+
+
      <p>Bent u in Colombia?</p>
+
+
 
      <ul>  <li>Volg de adviezen van de lokale autoriteiten en wees
   alert.</li>  <li>Let extra op in de buurt van politiekantoren en
     militaire gebouwen.</li>  <li>Vermijd demonstraties en plaatsen waar
     veel mensen samenkomen.</li> </ul>]]></paragraph></contentblock></category><category><name>Wat kan ik doen in een noodsituatie?</name><contentblock><paragraphtitle>In geval van nood</paragraphtitle><paragraph><![CDATA[<h4>Lokale hulpdiensten</h4>
 
+
+
                                           <p>Heeft u direct hulp nodig
   in   Colombia?   Neem   contact   op   met   de   lokale hulpdiensten:</p>
+
+
 
                                           <ul>  <li>Algemeen alarmnummer
     (politie):   123</li> </ul>
 
+
+
                                           <p>Let op: hulpverleners
   spreken   geen   of   nauwelijks   Engels.   Houd   hier   rekening mee.</p>
 
+
+
                                           <h4>Nood- of crisissituatie</h4>
+
+
+
+
 
 
                                           <ul>  <li>Bent u in Colombia
@@ -261,8 +335,14 @@
     <li>Heeft u hulp nodig? Neem contact op met uw reisverzekeraar of
     met de Nederlandse ambassade.</li> </ul>
 
+
+
                                           <h4>Contactgegevens
   Nederlandse   ambassade   in   geval   van nood</h4>
+
+
+
+
 
 
                                           <p>Nederlandse ambassades en
@@ -272,11 +352,17 @@
     href="tel:+31-247-247-247">+31 247 247 247</a> of
   via WhatsApp: <a href="https://wa.me/31857737400">+31 857 737 400</a>.</p>
 
+
+
                                           <p>Bent u in Colombia en heeft
   u   een   lokaal   telefoonnummer?   Bel   het   lokale nummer van de
   Nederlandse   ambassade. U betaalt dan   het   lokale tarief.</p>
 
+
+
                                           <h4>Nederlandse ambassade in Colombia</h4>
+
+
 
                                           <p>Bekijk de <a href="https://www.nederlandwereldwijd.nl/contact/ambassades-consulaten-generaal/colombia/ambassade-bogota">contactgegevens
     van de Nederlandse ambassade in Bogotá</a>.</p>]]></paragraph></contentblock></category><category><name>Hoe bereid ik mijn reis naar Colombia voor?</name><contentblock><paragraphtitle>Reisverzekering</paragraphtitle><paragraph><![CDATA[<ul>  <li>Sluit altijd een goede reisverzekering af die extra kosten
@@ -295,9 +381,15 @@
   en waar u bent verzekerd. In een noodgeval kan uw familie dan hulp
   inschakelen van uw verzekeraar.</div>]]></paragraph></contentblock><contentblock><paragraphtitle>Paspoort, visum, rijbewijs</paragraphtitle><paragraph><![CDATA[<h4>Paspoort</h4>
 
+
+
         <ul>  <li>U heeft een geldig paspoort nodig om naar Colombia te
   reizen.</li>  <li>Uw Nederlandse paspoort moet nog minstens 6 maanden
     geldig zijn op moment van aankomst in het land.</li> </ul>
+
+
+
+
 
 
         <p>Deel een kopie van uw paspoort met familie in Nederland. Als
@@ -306,10 +398,16 @@
     hoe u een veilige kopie maakt van uw paspoort</a> op de website van
   de Rijksoverheid.</p>
 
+
+
         <h4>Visum</h4>
+
+
 
         <p>Of u een visum nodig heeft, hangt af van hoelang u in
   Colombia blijft:</p>
+
+
 
         <ul>  <li>Blijft u 90 dagen of korter in Colombia? En reist u
     met     een     Nederlands paspoort? Dan heeft u geen visum
@@ -317,11 +415,19 @@
     reist u met een     Nederlands     paspoort? Dan heeft u een visum
   nodig.</li> </ul>
 
+
+
         <p>   <a href="https://www.rijksoverheid.nl/themas/migratie-en-reizen/ambassades-consulaten-en-overige-vertegenwoordigingen/overzicht-landen-en-gebieden/colombia">Neem
     contact op met de Colombiaanse ambassade in Den Haag</a> voor meer
   informatie over visa.</p>
 
+
+
         <h4>Registratie bij de immigratiedienst</h4>
+
+
+
+
 
 
         <p>Reist u naar Colombia? Meld uw reis dan vooraf bij de
@@ -329,7 +435,13 @@
     hiervoor het online CheckMig-formulier</a> (informatie in het
   Spaans, Engels en Frans).</p>
 
+
+
         <h4>Reizen met kinderen</h4>
+
+
+
+
 
 
         <p>Kinderen hebben ook een geldig paspoort en eventueel een
@@ -339,7 +451,11 @@
   kind</a> en neem die mee. Zo voorkomt u problemen en lange wachttijden
   bij grenscontroles.</p>
 
+
+
         <h4>Rijbewijs</h4>
+
+
 
         <p>Uw Nederlandse rijbewijs is geldig in Colombia. <a href="https://www.anwb.nl/vakantie/colombia/reisvoorbereiding/reisdocumenten">Lees
     meer over rijden in Colombia</a> op de website van de ANWB.</p>]]></paragraph></contentblock><contentblock><paragraphtitle>Reisvaccinaties</paragraphtitle><paragraph><![CDATA[<ul>  <li>     <a
@@ -363,6 +479,10 @@
     reis gaat.</li> </ul>]]></paragraph></contentblock><contentblock><paragraphtitle>Medicijnen</paragraphtitle><paragraph><![CDATA[<p>Gebruikt u medicijnen?</p>
 
 
+
+
+
+
                                           <ul>  <li>Neem voldoende
     medicijnen     mee,     ook     voor     extra   dagen.</li>
     <li>     <a href="https://www.hetcak.nl/medicijnen-mee-op-reis/">Check of u
@@ -370,18 +490,28 @@
     mogen nemen naar Colombia.</li>  <li>Neem de medicijnen altijd mee
     in de originele verpakking.</li> </ul>]]></paragraph></contentblock><contentblock><paragraphtitle>Bagageregels</paragraphtitle><paragraph><![CDATA[<h4>Wat mag ik meenemen naar Colombia?</h4>
 
+
+
                     <p>   <a href="https://www.iatatravelcentre.com/CO-colombia-customs-currency-airport-tax-regulations-details.htm">Check
     wat u mag meenemen naar Colombia</a> op de website van IATA
   (Informatie in het Engels).</p>
 
+
+
                     <h4>Wat mag ik mee terugnemen naar Nederland?</h4>
+
+
+
+
 
 
                     <p>Bekijk wat u vanuit Colombia mee terug mag nemen
   naar   Nederland   op   de pagina <a href="https://www.nederlandwereldwijd.nl/reizen-naar-nederland/meenemen-nederland">Wat
     mag ik meenemen naar Nederland?</a></p>
 
-                    <p> </p>]]></paragraph></contentblock></category></content><files><file><fileurl>https://opendata.nederlandwereldwijd.nl/v2/sources/nederlandwereldwijd/infotypes/countries/colombia/traveladvice/map?type=legend&amp;t=1796924597893</fileurl><mimetype>image/png</mimetype><filesize>234490</filesize><filename>Reisadvies_Colombia_10-12-2025.png</filename><filetitle>Reisadvies_Colombia_10-12-2025.png</filetitle><filedescription>Kaart bij reisadvies Colombia</filedescription><filemodifieddate>2026-12-10T17:43:17.893Z</filemodifieddate><maptype>legend</maptype></file><file><fileurl>https://opendata.nederlandwereldwijd.nl/v2/sources/nederlandwereldwijd/infotypes/countries/colombia/traveladvice/map?type=standard&amp;t=1796924419505</fileurl><mimetype>image/png</mimetype><filesize>1059387</filesize><filename>AppVersie_Reisadvies_Colombia_10-12-2025.png</filename><filetitle>AppVersie_Reisadvies_Colombia_10-12-2025.png</filetitle><filedescription>Kaart bij reisadvies Colombia</filedescription><filemodifieddate>2026-12-10T17:40:19.505Z</filemodifieddate><maptype>standard</maptype></file></files><authorities><department>Ministerie van Buitenlandse Zaken</department></authorities><creators><department>Ministerie van Buitenlandse Zaken</department></creators><lastmodified>2026-12-29T13:33:24.788Z</lastmodified><issued>2026-12-10T18:06:00.000Z</issued><available>2012-09-06T09:00:00.000Z</available><license>CC0 1.0 Universal</license><rightsholders><department>Ministerie van Buitenlandse Zaken</department></rightsholders><language>nl</language><additionalinformation><![CDATA[<h2>Ook nuttig</h2>
+
+
+                    <p> </p>]]></paragraph></contentblock></category></content><files><file><fileurl>https://opendata.nederlandwereldwijd.nl/v2/sources/nederlandwereldwijd/infotypes/countries/colombia/traveladvice/map?type=legend&amp;t=1798650527967</fileurl><mimetype>image/png</mimetype><filesize>234364</filesize><filename>Reisadvies_Colombia_30-12-2026.png</filename><filetitle>Reisadvies_Colombia_30-12-2026.png</filetitle><filedescription>Kaart bij reisadvies Colombia</filedescription><filemodifieddate>2026-12-30T17:08:47.967Z</filemodifieddate><maptype>legend</maptype></file><file><fileurl>https://opendata.nederlandwereldwijd.nl/v2/sources/nederlandwereldwijd/infotypes/countries/colombia/traveladvice/map?type=standard&amp;t=1798705779055</fileurl><mimetype>image/png</mimetype><filesize>1059193</filesize><filename>/20767974</filename><filetitle>/20767974</filetitle><filedescription/><filemodifieddate>2026-12-31T08:29:39.055Z</filemodifieddate><maptype>standard</maptype></file></files><authorities><department>Ministerie van Buitenlandse Zaken</department></authorities><creators><department>Ministerie van Buitenlandse Zaken</department></creators><lastmodified>2026-12-30T17:26:03.640Z</lastmodified><issued>2026-12-10T18:06:00.000Z</issued><available>2012-09-06T09:00:00.000Z</available><license>CC0 1.0 Universal</license><rightsholders><department>Ministerie van Buitenlandse Zaken</department></rightsholders><language>nl</language><additionalinformation><![CDATA[<h2>Ook nuttig</h2>
     <p>   <a
     href="https://www.nederlandwereldwijd.nl/reisadvies/reisadviezen-kleurcodes">Lees
     meer over reisadviezen en kleurcodes</a></p>]]></additionalinformation></document>

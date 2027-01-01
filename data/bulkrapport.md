@@ -1,13 +1,13 @@
 # Bulkrapport reisadviezen
 
-Gedraaid op 2026-12-31 over 226 reisadviezen.
+Gedraaid op 2027-01-01 over 226 reisadviezen.
 
 ## Hoe groot is de achterstand
 
 - **74** van de 226 adviezen hebben geen enkele harde fout.
 - **58** adviezen zitten boven de woordenlimiet.
 - Gemiddeld 1.1 eigen fouten per advies, los van wat uit de standaardtekst komt.
-- **302** van de 3417 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
+- **303** van de 3418 bevindingen steunen op een aanvulling: de regel komt uit de schrijfwijzer, maar het woord of domein staat er niet letterlijk in. Die zijn in de tool gemarkeerd.
 
 ## Zit in de standaardtekst
 
@@ -28,7 +28,7 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | soort | bevindingen | in hoeveel adviezen |
 |---|---:|---:|
 | rood — fout | 289 | 152 |
-| geel/oranje — let op | 2421 | 225 |
+| geel/oranje — let op | 2422 | 225 |
 | grijs — ter overweging | 707 | 183 |
 
 ## Per regel
@@ -36,15 +36,15 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | regel | adviezen | bevindingen |
 |---|---:|---:|
 | `zin-max-woorden` | 211 | 1195 |
-| `woord-onbekend` | 182 | 247 |
-| `zin-lijdende-vorm` | 158 | 400 |
+| `woord-onbekend` | 182 | 248 |
+| `zin-lijdende-vorm` | 158 | 401 |
 | `zin-frequentiewoord` | 145 | 414 |
 | `natuurgeweld-contact` | 116 | 116 |
 | `zin-twijfeltaal` | 100 | 167 |
 | `h4-niet-melden` | 64 | 65 |
 | `doc-woordenaantal` | 58 | 58 |
 | `aanhalingstekens` | 52 | 83 |
-| `link-tekstlengte` | 42 | 47 |
+| `link-tekstlengte` | 42 | 46 |
 | `h3-alleen-bij-uitzondering` | 42 | 42 |
 | `kleur-variant` | 40 | 45 |
 | `rubrieken-max` | 40 | 40 |
@@ -116,8 +116,8 @@ grijs ter overweging (ook een lange zin met een link erin, en twijfeltaal).
 | land | woorden | limiet |
 |---|---:|---:|
 | Thailand | 3340 | 2000 |
-| India | 2949 | 2000 |
 | Ecuador | 2929 | 2000 |
+| India | 2863 | 2000 |
 | Indonesië | 2816 | 2000 |
 | Mexico | 2677 | 2000 |
 | Tanzania | 2589 | 2000 |
